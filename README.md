@@ -1,7 +1,6 @@
 # Quantum 1D Linear Advection-Diffusion (Burgers) - Code & Results
 
-Code and results accompanying the manuscript by M. M. H. Akash, K. Shoele, and
-N.-Q. Nguyen, submitted to Physical Review A.
+Code and results accompanying the manuscript by M. M. H. Akash, K. Shoele have already been submitted to the Journal.
 
 ## Repository layout
 
