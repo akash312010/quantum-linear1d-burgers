@@ -1,0 +1,14 @@
+{
+  "length": 1.0,
+  "velocity_base": 1.0,
+  "velocity_amplitude": 0.3,
+  "velocity_wavenumber": 1,
+  "viscosity": 0.008,
+  "forcing_amplitude": 0.5,
+  "gaussian_width": 60.0,
+  "gaussian_center": 0.5,
+  "final_time": 1.0,
+  "production_dt": 0.001,
+  "spectral_threshold": 1e-10,
+  "measurement_tvd_target": 0.01
+}

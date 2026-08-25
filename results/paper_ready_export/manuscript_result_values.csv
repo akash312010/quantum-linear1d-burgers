@@ -1,0 +1,24 @@
+key,value,source
+studyA_nq4_L2_vs_matched,2.183619355565937e-05,Study A final HPC
+studyA_nq4_L2_vs_DOP853,2.231839774917069e-05,Study A final HPC
+studyA_nq4_avg_P_DAD,0.999349369334526,Study A final HPC
+studyA_nq4_min_P_DAD,0.9988958729228498,Study A final HPC
+studyA_nq5_L2_vs_matched,0.0001011979715007704,Study A final HPC
+studyA_nq5_L2_vs_DOP853,0.0001015096229603651,Study A final HPC
+studyA_nq5_avg_P_DAD,0.9993689998692431,Study A final HPC
+studyA_nq5_min_P_DAD,0.998891693264873,Study A final HPC
+manufactured_spatial_median_order,1.9972755037748657,Study I
+temporal_local_defect_median_order,2.99706587744103,Study H
+postselection_remainder_median_order,2.000061987600301,Study I
+postselection_remainder_C,0.6103095079030403,Study I
+energy_budget_max_abs_residual,0.000124216143323589,Study F
+ancilla_dissipation_correlation,0.9999999963218263,Study F
+studyG_T,50.0,Study G final HPC
+studyG_nsteps,50000.0,Study G final HPC
+studyG_L2_vs_DOP853_T50,1.760638839312181e-05,Study G final HPC
+studyG_L2_vs_steady,0.8348736622416795,Study G final HPC
+studyG_L2_DOP853_vs_steady,0.8348707739081043,Study G final HPC
+studyG_cum_log10_P,-1.654078557151666,Study G final HPC
+studyG_P_total,0.02217795218678051,Study G final HPC
+studyG_shots_no_RUS,45.08982576831709,Study G final HPC
+studyG_circuit_calls_with_RUS,50003.80865662834,Study G final HPC

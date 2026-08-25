@@ -1,0 +1,62 @@
+[
+  {
+    "cell": 0,
+    "status": "completed",
+    "elapsed_seconds": 0.5997914215549827
+  },
+  {
+    "cell": 1,
+    "status": "completed",
+    "elapsed_seconds": 1.3428537882864475
+  },
+  {
+    "cell": 2,
+    "status": "completed",
+    "elapsed_seconds": 437.857584817335
+  },
+  {
+    "cell": 3,
+    "status": "completed",
+    "elapsed_seconds": 441.3148914286867
+  },
+  {
+    "cell": 4,
+    "status": "completed",
+    "elapsed_seconds": 650.8254054877907
+  },
+  {
+    "cell": 5,
+    "status": "completed",
+    "elapsed_seconds": 320.5513678332791
+  },
+  {
+    "cell": 7,
+    "status": "completed",
+    "elapsed_seconds": 3.4029171727597713
+  },
+  {
+    "cell": 8,
+    "status": "completed",
+    "elapsed_seconds": 0.12066843081265688
+  },
+  {
+    "cell": 9,
+    "status": "completed",
+    "elapsed_seconds": 1122.3390077287331
+  },
+  {
+    "cell": 10,
+    "status": "completed",
+    "elapsed_seconds": 388.9741193559021
+  },
+  {
+    "cell": 11,
+    "status": "completed",
+    "elapsed_seconds": 95.0889247758314
+  },
+  {
+    "cell": 12,
+    "status": "completed",
+    "elapsed_seconds": 4780.5918375412
+  }
+]

@@ -1,0 +1,126 @@
+% Paper-ready additions generated from final Slurm studies A--I.
+% The manuscript, document class, title, authors, and affiliations were not edited.
+% Every proposed addition below is colored red.
+
+% Suggested insertion after Sec. "Accuracy decomposition and computable bound".
+{\color{red}
+\paragraph{Independent accuracy audit.}
+The full semidiscrete PDE was also tested against a manufactured continuum
+solution.  The relative spatial error decreases with median observed order
+$1.99728$.  Independently, at fixed diffusive scale
+$\Delta t N^2=0.08$, the one-step augmented-map defect has median order
+$2.99707$, consistent with the predicted
+$\mathcal{O}(\Delta t^3)$ local defect.  The diffusion postselection
+expansion was tested directly: its remainder converges with order
+$2.00006$ and satisfies
+$\max_n|r_n|/\Delta t^2=0.61031$ over the tested time steps.
+
+\begin{table}[t]
+\caption{Manufactured-solution spatial convergence for the complete
+semidiscrete PDE at $T=0.1$.}
+\label{tab:hpc_manufactured_spatial}
+\centering
+\begin{tabular}{rcc}
+\hline\hline
+$N$ & relative $L_2$ error & observed order \\
+\hline
+16 & $1.14889\times 10^{-1}$ & -- \\
+32 & $2.91268\times 10^{-2}$ & 1.97982 \\
+64 & $7.30389\times 10^{-3}$ & 1.99561 \\
+128 & $1.82731\times 10^{-3}$ & 1.99894 \\
+256 & $4.56911\times 10^{-4}$ & 1.99974 \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+The preparation-threshold audit makes
+Eq.~\eqref{eq:prep_error_bound} quantitative.  Tightening the Fourier
+threshold reduces the discarded norm and the normalized one-step bound while
+increasing the active-mode count:
+\begin{center}
+\begin{tabular}{crrrcc}
+\hline
+threshold & $K_{\min}$ & $K_{\rm med}$ & $K_{\max}$ &
+$\eta_{\max}$ & one-step bound \\
+\hline
+$1\times 10^{-4}$ & 11 & 15 & 17 & $1.438\times 10^{-4}$ & $2.876\times 10^{-4}$ \\
+$1\times 10^{-6}$ & 15 & 23 & 25 & $2.485\times 10^{-6}$ & $4.969\times 10^{-6}$ \\
+$1\times 10^{-8}$ & 29 & 38 & 44 & $3.950\times 10^{-8}$ & $7.900\times 10^{-8}$ \\
+$1\times 10^{-10}$ & 42 & 50 & 64 & $2.144\times 10^{-10}$ & $4.289\times 10^{-10}$ \\
+$1\times 10^{-12}$ & 52 & 60 & 64 & $1.958\times 10^{-12}$ & $3.915\times 10^{-12}$ \\
+\hline
+\end{tabular}
+\end{center}
+}
+
+% Suggested insertion after Sec. "Temporal convergence and Richardson extrapolation".
+{\color{red}
+\paragraph{Accuracy-to-kernel-cost estimate.}
+Fits to the final HPC sweep give
+$e_{\rm base}=C_2\Delta t^2$ and
+$e_{\rm Rich}=C_4\Delta t^4$.  The resulting trajectory counts for $T=1$
+are listed below; the Richardson count includes both the fine and coarse
+trajectories.  These are homogeneous-kernel counts only.  State preparation,
+Repeat-Until-Success retries, sampling, and phase-sensitive reconstruction
+remain separate end-to-end costs.
+
+\begin{table}[t]
+\caption{Kernel calls predicted from the measured accuracy constants.}
+\label{tab:hpc_accuracy_cost}
+\centering
+\begin{tabular}{ccrrc}
+\hline\hline
+$n_q$ & target relative $L_2$ & base & Richardson & reduction \\
+\hline
+4 & $1\times 10^{-4}$ & 473 & 108 & 4.38 \\
+4 & $1\times 10^{-6}$ & 4725 & 341 & 13.86 \\
+5 & $1\times 10^{-4}$ & 1008 & 240 & 4.20 \\
+5 & $1\times 10^{-6}$ & 10075 & 756 & 13.33 \\
+\hline\hline
+\end{tabular}
+\end{table}
+}
+
+% Suggested insertion in Sec. "Energy budget and the ancilla--dissipation identity".
+{\color{red}
+The final HPC audit bounds the absolute discrete energy-budget residual by
+$1.24216\times 10^{-4}$.  The measured diffusion-ancilla loss and
+its first-order dissipation prediction have Pearson correlation
+$0.9999999963$.  The separate time-step sweep shows that the
+unmodeled remainder is genuinely second order, rather than merely small for
+the canonical step size.
+}
+
+% Suggested insertion in Sec. "Circuit resources".
+{\color{red}
+\begin{table*}[t]
+\caption{Hardware-independent homogeneous-kernel and readout projection.
+Histogram shots target expected TVD $10^{-2}$; tomography is a
+phase-sensitive copy proxy at accuracy $10^{-2}$.}
+\label{tab:hpc_resource_projection}
+\centering
+\begin{tabular}{rrrrrrr}
+\hline\hline
+$n_q$ & $N$ & peak qubits & adv. rotations & diff. rotations &
+histogram shots & tomography copies \\
+\hline
+4 & 16 & 5 & 24 & 32 & 37500 & 160000 \\
+6 & 64 & 7 & 96 & 128 & 157500 & 640000 \\
+8 & 256 & 9 & 384 & 512 & 637500 & 2560000 \\
+10 & 1024 & 11 & 1536 & 2048 & 2557500 & 10240000 \\
+12 & 4096 & 13 & 6144 & 8192 & 10237500 & 40960000 \\
+\hline\hline
+\end{tabular}
+\end{table*}
+}
+
+% Suggested insertion in the long-horizon subsection.
+{\color{red}
+For the $T=50$ trajectory
+(50000 time steps), the final relative $L_2$ error
+against DOP853 is $1.76064\times 10^{-5}$.
+The cumulative success record is
+$\log_{10}P=-1.65408$, whereas per-step
+Repeat-Until-Success requires an expected
+$50003.8$ kernel calls in total.
+}

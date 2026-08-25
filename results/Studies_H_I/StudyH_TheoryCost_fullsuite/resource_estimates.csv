@@ -1,0 +1,11 @@
+nq,N,peak_qubits_kernel,advection_multicontrolled_Ry,controls_per_advection_rotation,diffusion_UCRY_blocks,diffusion_mode_rotations_logical,Fourier_transforms,Fourier_two_qubit_gates_idealized,velocity_parameters_loaded,worst_case_prep_scaling_Kn_times_nq,time_steps,histogram_shots_for_expected_TVD_target,generic_amplitude_tomography_copy_proxy_N_over_eps2
+3,8,4,12,2,2,16,3,9,8,24,1000,17500,80000
+4,16,5,24,3,2,32,3,18,16,64,1000,37500,160000
+5,32,6,48,4,2,64,3,30,32,160,1000,77500,320000
+6,64,7,96,5,2,128,3,45,64,384,1000,157500,640000
+7,128,8,192,6,2,256,3,63,128,896,1000,317500,1280000
+8,256,9,384,7,2,512,3,84,256,2048,1000,637500,2560000
+9,512,10,768,8,2,1024,3,108,512,4608,1000,1277500,5120000
+10,1024,11,1536,9,2,2048,3,135,1024,10240,1000,2557500,10240000
+11,2048,12,3072,10,2,4096,3,165,2048,22528,1000,5117500,20480000
+12,4096,13,6144,11,2,8192,3,198,4096,49152,1000,10237500,40960000
