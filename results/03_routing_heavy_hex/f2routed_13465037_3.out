@@ -1,0 +1,6 @@
+{"dim": 2, "n": 2, "vel": "random", "all_to_all": 138, "depth": 432, "heavyhex": [256, 193, 193], "heavyhex_depth": 521, "native": 270, "active": 5, "err": 8.373356223129914e-15, "s": 0.3}
+{"dim": 2, "n": 3, "vel": "random", "all_to_all": 432, "depth": 1540, "heavyhex": [836, 877, 836], "heavyhex_depth": 1736, "native": 876, "active": 7, "err": 2.820982546952047e-15, "s": 1.0}
+{"dim": 2, "n": 4, "vel": "random", "all_to_all": 1336, "depth": 5255, "heavyhex": [2901, 2913, 3207], "heavyhex_depth": 6011, "native": 2965, "active": 9, "err": 1.799304981195691e-14, "s": 3.1}
+{"dim": 2, "n": 5, "vel": "random", "all_to_all": 4356, "depth": 19153, "heavyhex": [10141, 11204, 10141], "heavyhex_depth": 21247, "native": 10179, "active": 15, "err": 4.214003307527391e-14, "s": 38.9}
+{"dim": 2, "n": 6, "vel": "random", "all_to_all": 15540, "depth": 73174, "heavyhex": [41900, 40987, 37136], "heavyhex_depth": 78253, "native": 41964, "active": 14, "err": 1.0427251879953105e-13, "s": 72.8}
+done 120.6 s

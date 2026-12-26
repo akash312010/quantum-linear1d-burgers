@@ -1,0 +1,6 @@
+# Label positions adjusted by hand after export (14 Dec 2026): legend rows aligned with their symbols,
+# panel letters and y-labels kept inside the canvas. make_previews.py applies each line (old<TAB>new)
+# to out/<name>_overpic.tex after every MATLAB export.
+\qleg{37.79}{39.01}{classical}	\qleg{36.80}{38.70}{ref.}
+\qleg{37.79}{34.03}{$B e^{\lambda t}$}	\qleg{36.80}{34.03}{$B e^{\lambda t}$}
+\qleg{37.79}{29.04}{$T{=}50$}	\qleg{36.80}{29.04}{$T{=}50$}

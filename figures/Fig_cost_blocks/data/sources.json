@@ -1,0 +1,9 @@
+[
+ {
+  "file": "cost_blocks.csv",
+  "source": [
+   "figures/Fig_resources/data/fig10_resources.csv"
+  ],
+  "note": "rows variant=new; columns mod_*_cx (each block compiled alone), percentages of advection+diffusion+QFT"
+ }
+]

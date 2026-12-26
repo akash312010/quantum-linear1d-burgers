@@ -1,0 +1,608 @@
+{
+ "meta": {
+  "date": "2026-12-06",
+  "qiskit": "2.5.1",
+  "legacy": {
+   "notebook": "code/legacy/Linear_updated_May24.ipynb",
+   "notebook_sha256": "51a344e4b84105f36d292218892ffbd26c076d3bf0f47a4985f132155b7e6e62",
+   "executed_slice_sha256": "03722cccb0d7280210f679d764f889e11bf0ce15a1b5d9f50a10aebd1623fc12",
+   "DO_SWAPS": false,
+   "ADV_MODE": "gray_trotter"
+  },
+  "contract": "caseA_newstep_resources.tr (opt 1, seed 7, qubits_initially_zero=False)",
+  "source_sha256": {
+   "caseA_1d_diffusion_crossover.py": "8e1d20b82e8518590c7eb23b3552fa8024c03bf3a7900be1e34c9722768d5a4c",
+   "caseA_newstep_resources.py": "fcc102048c6e98cc93b8d0f3e0a7824ccb0fb39b7a9929baa9db733a209db227",
+   "caseA_1d_story.py": "039e6647084add6fd13d9e667ed3c442a95d85df0f7c16bcd2ce7048c2b781f2",
+   "ibm_fake_device.py": "4c4f598e3c505b6cc6bbac0a223bf323bf200ab55e4793ce6a470b7d02f484ad"
+  },
+  "seconds": 23.8
+ },
+ "rows": [
+  {
+   "n": 2,
+   "N": 4,
+   "dt": 0.02,
+   "factors_per_half": 3,
+   "new_step": {
+    "cx": 46,
+    "depth": 164,
+    "cx_depth": 46,
+    "oneq": 120,
+    "measure": 6,
+    "reset": 6,
+    "width": 3
+   },
+   "modewise_step": {
+    "cx": 36,
+    "depth": 109,
+    "cx_depth": 36,
+    "oneq": 87,
+    "measure": 0,
+    "reset": 0,
+    "width": 4
+   },
+   "new_diffusion": {
+    "cx": 26,
+    "depth": 112,
+    "cx_depth": 26,
+    "oneq": 80,
+    "measure": 6,
+    "reset": 6,
+    "width": 3
+   },
+   "modewise_diffusion": {
+    "cx": 8,
+    "depth": 31,
+    "cx_depth": 7,
+    "oneq": 32,
+    "measure": 0,
+    "reset": 0,
+    "width": 4
+   },
+   "qft_pair": {
+    "cx": 4,
+    "depth": 13,
+    "cx_depth": 4,
+    "oneq": 11,
+    "measure": 0,
+    "reset": 0,
+    "width": 2
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 8,
+    "depth": 32,
+    "cx_depth": 8,
+    "oneq": 24,
+    "measure": 0,
+    "reset": 0,
+    "width": 2
+   },
+   "new_check": 4.5015455846979215e-15,
+   "modewise_check": 1.2325475812854657e-15,
+   "seconds": 0.1
+  },
+  {
+   "n": 3,
+   "N": 8,
+   "dt": 0.02,
+   "factors_per_half": 6,
+   "new_step": {
+    "cx": 110,
+    "depth": 373,
+    "cx_depth": 108,
+    "oneq": 284,
+    "measure": 12,
+    "reset": 12,
+    "width": 4
+   },
+   "modewise_step": {
+    "cx": 76,
+    "depth": 219,
+    "cx_depth": 76,
+    "oneq": 187,
+    "measure": 0,
+    "reset": 0,
+    "width": 5
+   },
+   "new_diffusion": {
+    "cx": 64,
+    "depth": 264,
+    "cx_depth": 63,
+    "oneq": 192,
+    "measure": 12,
+    "reset": 12,
+    "width": 4
+   },
+   "modewise_diffusion": {
+    "cx": 16,
+    "depth": 71,
+    "cx_depth": 15,
+    "oneq": 64,
+    "measure": 0,
+    "reset": 0,
+    "width": 5
+   },
+   "qft_pair": {
+    "cx": 12,
+    "depth": 29,
+    "cx_depth": 12,
+    "oneq": 27,
+    "measure": 0,
+    "reset": 0,
+    "width": 3
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 24,
+    "depth": 72,
+    "cx_depth": 24,
+    "oneq": 60,
+    "measure": 0,
+    "reset": 0,
+    "width": 3
+   },
+   "new_check": 7.544616934765716e-15,
+   "modewise_check": 9.120737231489816e-15,
+   "seconds": 0.1
+  },
+  {
+   "n": 4,
+   "N": 16,
+   "dt": 0.02,
+   "factors_per_half": 10,
+   "new_step": {
+    "cx": 224,
+    "depth": 692,
+    "cx_depth": 209,
+    "oneq": 529,
+    "measure": 20,
+    "reset": 20,
+    "width": 5
+   },
+   "modewise_step": {
+    "cx": 168,
+    "depth": 414,
+    "cx_depth": 146,
+    "oneq": 358,
+    "measure": 0,
+    "reset": 0,
+    "width": 6
+   },
+   "new_diffusion": {
+    "cx": 118,
+    "depth": 481,
+    "cx_depth": 116,
+    "oneq": 352,
+    "measure": 20,
+    "reset": 20,
+    "width": 5
+   },
+   "modewise_diffusion": {
+    "cx": 32,
+    "depth": 151,
+    "cx_depth": 31,
+    "oneq": 128,
+    "measure": 0,
+    "reset": 0,
+    "width": 6
+   },
+   "qft_pair": {
+    "cx": 24,
+    "depth": 45,
+    "cx_depth": 20,
+    "oneq": 49,
+    "measure": 0,
+    "reset": 0,
+    "width": 4
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 64,
+    "depth": 157,
+    "cx_depth": 63,
+    "oneq": 123,
+    "measure": 0,
+    "reset": 0,
+    "width": 4
+   },
+   "new_check": 2.9048036546984302e-15,
+   "modewise_check": 4.579249418244023e-15,
+   "seconds": 0.2
+  },
+  {
+   "n": 5,
+   "N": 32,
+   "dt": 0.02,
+   "factors_per_half": 15,
+   "new_step": {
+    "cx": 396,
+    "depth": 1201,
+    "cx_depth": 369,
+    "oneq": 946,
+    "measure": 30,
+    "reset": 30,
+    "width": 6
+   },
+   "modewise_step": {
+    "cx": 308,
+    "depth": 798,
+    "cx_depth": 264,
+    "oneq": 689,
+    "measure": 0,
+    "reset": 0,
+    "width": 7
+   },
+   "new_diffusion": {
+    "cx": 188,
+    "depth": 762,
+    "cx_depth": 185,
+    "oneq": 560,
+    "measure": 30,
+    "reset": 30,
+    "width": 6
+   },
+   "modewise_diffusion": {
+    "cx": 64,
+    "depth": 311,
+    "cx_depth": 63,
+    "oneq": 256,
+    "measure": 0,
+    "reset": 0,
+    "width": 7
+   },
+   "qft_pair": {
+    "cx": 40,
+    "depth": 61,
+    "cx_depth": 28,
+    "oneq": 77,
+    "measure": 0,
+    "reset": 0,
+    "width": 5
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 160,
+    "depth": 378,
+    "cx_depth": 154,
+    "oneq": 287,
+    "measure": 0,
+    "reset": 0,
+    "width": 5
+   },
+   "new_check": 1.842922149600285e-14,
+   "modewise_check": 2.3405785025949234e-15,
+   "seconds": 0.3
+  },
+  {
+   "n": 6,
+   "N": 64,
+   "dt": 0.02,
+   "factors_per_half": 21,
+   "new_step": {
+    "cx": 634,
+    "depth": 1893,
+    "cx_depth": 584,
+    "oneq": 1490,
+    "measure": 42,
+    "reset": 42,
+    "width": 7
+   },
+   "modewise_step": {
+    "cx": 556,
+    "depth": 1482,
+    "cx_depth": 466,
+    "oneq": 1301,
+    "measure": 0,
+    "reset": 0,
+    "width": 8
+   },
+   "new_diffusion": {
+    "cx": 274,
+    "depth": 1107,
+    "cx_depth": 270,
+    "oneq": 816,
+    "measure": 42,
+    "reset": 42,
+    "width": 7
+   },
+   "modewise_diffusion": {
+    "cx": 128,
+    "depth": 631,
+    "cx_depth": 127,
+    "oneq": 512,
+    "measure": 0,
+    "reset": 0,
+    "width": 8
+   },
+   "qft_pair": {
+    "cx": 60,
+    "depth": 77,
+    "cx_depth": 36,
+    "oneq": 111,
+    "measure": 0,
+    "reset": 0,
+    "width": 6
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 364,
+    "depth": 839,
+    "cx_depth": 334,
+    "oneq": 668,
+    "measure": 0,
+    "reset": 0,
+    "width": 6
+   },
+   "new_check": 1.4254427053402195e-14,
+   "modewise_check": 7.363405649518547e-15,
+   "seconds": 0.6
+  },
+  {
+   "n": 7,
+   "N": 128,
+   "dt": 0.02,
+   "factors_per_half": 28,
+   "new_step": {
+    "cx": 966,
+    "depth": 2856,
+    "cx_depth": 883,
+    "oneq": 2283,
+    "measure": 56,
+    "reset": 56,
+    "width": 8
+   },
+   "modewise_step": {
+    "cx": 920,
+    "depth": 2663,
+    "cx_depth": 788,
+    "oneq": 2262,
+    "measure": 0,
+    "reset": 0,
+    "width": 9
+   },
+   "new_diffusion": {
+    "cx": 376,
+    "depth": 1516,
+    "cx_depth": 371,
+    "oneq": 1120,
+    "measure": 56,
+    "reset": 56,
+    "width": 8
+   },
+   "modewise_diffusion": {
+    "cx": 256,
+    "depth": 1271,
+    "cx_depth": 255,
+    "oneq": 1024,
+    "measure": 0,
+    "reset": 0,
+    "width": 9
+   },
+   "qft_pair": {
+    "cx": 84,
+    "depth": 93,
+    "cx_depth": 44,
+    "oneq": 151,
+    "measure": 0,
+    "reset": 0,
+    "width": 7
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 616,
+    "depth": 1379,
+    "cx_depth": 566,
+    "oneq": 1140,
+    "measure": 0,
+    "reset": 0,
+    "width": 7
+   },
+   "new_check": 1.5619442471236244e-14,
+   "modewise_check": 5.864022248704804e-15,
+   "seconds": 1.4
+  },
+  {
+   "n": 8,
+   "N": 256,
+   "dt": 0.02,
+   "factors_per_half": 36,
+   "new_step": {
+    "cx": 1428,
+    "depth": 4211,
+    "cx_depth": 1309,
+    "oneq": 3309,
+    "measure": 72,
+    "reset": 72,
+    "width": 9
+   },
+   "modewise_step": {
+    "cx": 1568,
+    "depth": 4791,
+    "cx_depth": 1346,
+    "oneq": 4057,
+    "measure": 0,
+    "reset": 0,
+    "width": 10
+   },
+   "new_diffusion": {
+    "cx": 494,
+    "depth": 1989,
+    "cx_depth": 488,
+    "oneq": 1472,
+    "measure": 72,
+    "reset": 72,
+    "width": 9
+   },
+   "modewise_diffusion": {
+    "cx": 512,
+    "depth": 2543,
+    "cx_depth": 511,
+    "oneq": 2040,
+    "measure": 0,
+    "reset": 0,
+    "width": 10
+   },
+   "qft_pair": {
+    "cx": 112,
+    "depth": 109,
+    "cx_depth": 52,
+    "oneq": 197,
+    "measure": 0,
+    "reset": 0,
+    "width": 8
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 1028,
+    "depth": 2357,
+    "cx_depth": 904,
+    "oneq": 1955,
+    "measure": 0,
+    "reset": 0,
+    "width": 8
+   },
+   "new_check": 9.393632538160623e-15,
+   "modewise_check": 4.442740617295447e-15,
+   "seconds": 1.4
+  },
+  {
+   "n": 9,
+   "N": 512,
+   "dt": 0.02,
+   "factors_per_half": 45,
+   "new_step": {
+    "cx": 2136,
+    "depth": 6213,
+    "cx_depth": 1947,
+    "oneq": 4892,
+    "measure": 90,
+    "reset": 90,
+    "width": 10
+   },
+   "modewise_step": {
+    "cx": 2660,
+    "depth": 8715,
+    "cx_depth": 2334,
+    "oneq": 7247,
+    "measure": 0,
+    "reset": 0,
+    "width": 11
+   },
+   "new_diffusion": {
+    "cx": 628,
+    "depth": 2522,
+    "cx_depth": 621,
+    "oneq": 1868,
+    "measure": 90,
+    "reset": 90,
+    "width": 10
+   },
+   "modewise_diffusion": {
+    "cx": 1024,
+    "depth": 5079,
+    "cx_depth": 1023,
+    "oneq": 4064,
+    "measure": 0,
+    "reset": 0,
+    "width": 11
+   },
+   "qft_pair": {
+    "cx": 144,
+    "depth": 125,
+    "cx_depth": 60,
+    "oneq": 249,
+    "measure": 0,
+    "reset": 0,
+    "width": 9
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 1672,
+    "depth": 4015,
+    "cx_depth": 1525,
+    "oneq": 3154,
+    "measure": 0,
+    "reset": 0,
+    "width": 9
+   },
+   "new_check": 1.870230311610036e-14,
+   "modewise_check": 1.6553987234347575e-12,
+   "seconds": 3.3
+  },
+  {
+   "n": 10,
+   "N": 1024,
+   "dt": 0.02,
+   "factors_per_half": 55,
+   "new_step": {
+    "cx": 3254,
+    "depth": 9339,
+    "cx_depth": 2975,
+    "oneq": 7224,
+    "measure": 110,
+    "reset": 110,
+    "width": 11
+   },
+   "modewise_step": {
+    "cx": 4716,
+    "depth": 16283,
+    "cx_depth": 4248,
+    "oneq": 13266,
+    "measure": 0,
+    "reset": 0,
+    "width": 12
+   },
+   "new_diffusion": {
+    "cx": 778,
+    "depth": 3119,
+    "cx_depth": 770,
+    "oneq": 2312,
+    "measure": 110,
+    "reset": 110,
+    "width": 11
+   },
+   "modewise_diffusion": {
+    "cx": 2048,
+    "depth": 10103,
+    "cx_depth": 2047,
+    "oneq": 8064,
+    "measure": 0,
+    "reset": 0,
+    "width": 12
+   },
+   "qft_pair": {
+    "cx": 180,
+    "depth": 141,
+    "cx_depth": 68,
+    "oneq": 307,
+    "measure": 0,
+    "reset": 0,
+    "width": 10
+   },
+   "new_qft_pairs": 1,
+   "modewise_qft_pairs": 2,
+   "advection": {
+    "cx": 2756,
+    "depth": 6965,
+    "cx_depth": 2554,
+    "oneq": 5321,
+    "measure": 0,
+    "reset": 0,
+    "width": 10
+   },
+   "new_check": 1.157060714523609e-14,
+   "modewise_check": 3.902115716519306e-12,
+   "seconds": 15.8
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+=== tg cosy
+3 0.02 {'split_error': 0.0012481295913053764, 'rel_vs_run_caseA': 3.915281937366041e-12, 'seconds': 10.0}
+3 0.01 {'split_error': 0.00031173040195292686, 'rel_vs_run_caseA': 3.011293626412248e-12, 'seconds': 22.7}
+3 0.005 {'split_error': 7.791354089029575e-05, 'rel_vs_run_caseA': 1.461313102513729e-11, 'seconds': 49.0}
+3 0.0025 {'split_error': 1.9477191001066414e-05, 'rel_vs_run_caseA': 2.0853915005852586e-11, 'seconds': 103.3}
+3 richardson [(0.02, '2.673e-06', nan), (0.01, '1.668e-07', 4.002), (0.005, '1.042e-08', 4.001)]
+4 0.02 {'split_error': 0.009216463298423065, 'rel_vs_run_caseA': 1.7545689289209054e-12, 'seconds': 41.3}
+4 0.01 {'split_error': 0.0023001066315530092, 'rel_vs_run_caseA': 1.3006089143404615e-12, 'seconds': 114.6}
+4 0.005 {'split_error': 0.0005747105624958656, 'rel_vs_run_caseA': 1.2433394737323353e-11, 'seconds': 188.2}
+4 0.0025 {'split_error': 0.00014365686893900187, 'rel_vs_run_caseA': 3.201564414047018e-11, 'seconds': 329.5}
+4 richardson [(0.02, '1.323e-04', nan), (0.01, '8.239e-06', 4.005), (0.005, '5.144e-07', 4.001)]
+PASS -> RUN_DIR\results_local_caseA\caseA_qtraj_richardson_tg_cosy_n3-4_local.json 859.6 s
+=== tg sincos
+3 0.02 {'split_error': 0.0033346749088523637, 'rel_vs_run_caseA': 8.008820821034824e-12, 'seconds': 27.4}
+3 0.01 {'split_error': 0.000832857939042512, 'rel_vs_run_caseA': 6.1998818475775215e-12, 'seconds': 30.2}
+3 0.005 {'split_error': 0.0002081633221517737, 'rel_vs_run_caseA': 2.9943489350165044e-11, 'seconds': 42.1}
+3 0.0025 {'split_error': 5.2037625577755345e-05, 'rel_vs_run_caseA': 4.270753000339026e-11, 'seconds': 76.7}
+3 richardson [(0.02, '6.891e-06', nan), (0.01, '4.300e-07', 4.002), (0.005, '2.687e-08', 4.001)]
+4 0.02 {'split_error': 0.023210654448758538, 'rel_vs_run_caseA': 3.472248661265855e-12, 'seconds': 26.6}
+4 0.01 {'split_error': 0.0057853745734202265, 'rel_vs_run_caseA': 2.7136332520367427e-12, 'seconds': 63.2}
+4 0.005 {'split_error': 0.0014451060715416205, 'rel_vs_run_caseA': 2.523719853369054e-11, 'seconds': 116.1}
+4 0.0025 {'split_error': 0.00036119674002912163, 'rel_vs_run_caseA': 6.511452523885253e-11, 'seconds': 233.6}
+4 richardson [(0.02, '3.372e-04', nan), (0.01, '2.099e-05', 4.005), (0.005, '1.311e-06', 4.001)]
+PASS -> RUN_DIR\results_local_caseA\caseA_qtraj_richardson_tg_sincos_n3-4_local.json 616.4 s
+=== tg none
+3 0.02 {'split_error': 0.003281785225711741, 'rel_vs_run_caseA': 8.199873145440446e-12, 'seconds': 11.2}
+3 0.01 {'split_error': 0.0008196058811777741, 'rel_vs_run_caseA': 6.3828034798264165e-12, 'seconds': 21.7}
+3 0.005 {'split_error': 0.0002048484389959004, 'rel_vs_run_caseA': 3.069797639824408e-11, 'seconds': 37.1}
+3 0.0025 {'split_error': 5.120878729433154e-05, 'rel_vs_run_caseA': 4.3835914649876556e-11, 'seconds': 63.2}
+3 richardson [(0.02, '7.008e-06', nan), (0.01, '4.373e-07', 4.002), (0.005, '2.732e-08', 4.001)]
+4 0.02 {'split_error': 0.023127532084913534, 'rel_vs_run_caseA': 3.520563808017534e-12, 'seconds': 22.3}
+4 0.01 {'split_error': 0.005765031092836053, 'rel_vs_run_caseA': 2.7972350059152605e-12, 'seconds': 50.7}
+4 0.005 {'split_error': 0.0014400450049240933, 'rel_vs_run_caseA': 2.540608455700567e-11, 'seconds': 102.7}
+4 0.0025 {'split_error': 0.00035993298351900147, 'rel_vs_run_caseA': 6.546463490030983e-11, 'seconds': 221.2}
+4 richardson [(0.02, '3.401e-04', nan), (0.01, '2.117e-05', 4.005), (0.005, '1.322e-06', 4.001)]
+PASS -> RUN_DIR\results_local_caseA\caseA_qtraj_richardson_tg_none_n3-4_local.json 530.7 s
+=== vortex cosy
+3 0.02 {'split_error': 0.0012972158554644627, 'rel_vs_run_caseA': 6.220711146647956e-13, 'seconds': 12.8}
+3 0.01 {'split_error': 0.00032396798829380246, 'rel_vs_run_caseA': 6.24147947709847e-12, 'seconds': 25.7}
+3 0.005 {'split_error': 8.097081858199492e-05, 'rel_vs_run_caseA': 1.1950576351073552e-12, 'seconds': 60.0}
+3 0.0025 {'split_error': 2.024137803636181e-05, 'rel_vs_run_caseA': 1.0937712068427371e-11, 'seconds': 101.0}
+3 richardson [(0.02, '2.655e-06', nan), (0.01, '1.657e-07', 4.002), (0.005, '1.035e-08', 4.001)]
+4 0.02 {'split_error': 0.0092415924270573, 'rel_vs_run_caseA': 2.0431571151941863e-11, 'seconds': 45.8}
+4 0.01 {'split_error': 0.0023056188359327277, 'rel_vs_run_caseA': 3.9332555725621054e-11, 'seconds': 78.6}
+4 0.005 {'split_error': 0.0005760426524298748, 'rel_vs_run_caseA': 7.734252372233987e-11, 'seconds': 145.5}
+4 0.0025 {'split_error': 0.00014398705216660588, 'rel_vs_run_caseA': 1.4643193531016586e-10, 'seconds': 357.8}
+4 richardson [(0.02, '1.346e-04', nan), (0.01, '8.385e-06', 4.005), (0.005, '5.236e-07', 4.001)]
+PASS -> RUN_DIR\results_local_caseA\caseA_qtraj_richardson_vortex_cosy_n3-4_local.json 827.7 s
+=== vortex none
+3 0.02 {'split_error': 0.0033409992288776376, 'rel_vs_run_caseA': 1.3292833975433238e-12, 'seconds': 14.7}
+3 0.01 {'split_error': 0.0008344284157684854, 'rel_vs_run_caseA': 1.3070892038950707e-11, 'seconds': 43.2}
+3 0.005 {'split_error': 0.00020855530203273164, 'rel_vs_run_caseA': 2.2628022224308886e-12, 'seconds': 93.1}
+3 0.0025 {'split_error': 5.213558022681596e-05, 'rel_vs_run_caseA': 2.3126128072895394e-11, 'seconds': 185.9}
+3 richardson [(0.02, '6.848e-06', nan), (0.01, '4.274e-07', 4.002), (0.005, '2.670e-08', 4.001)]
+4 0.02 {'split_error': 0.023784799276962084, 'rel_vs_run_caseA': 4.276970094033047e-11, 'seconds': 76.0}
+4 0.01 {'split_error': 0.005932974121146101, 'rel_vs_run_caseA': 8.228397938497009e-11, 'seconds': 141.1}
+4 0.005 {'split_error': 0.0014822523253094962, 'rel_vs_run_caseA': 1.6196511082463555e-10, 'seconds': 266.7}
+4 0.0025 {'split_error': 0.0003704985789584828, 'rel_vs_run_caseA': 3.064646132061416e-10, 'seconds': 335.0}
+4 richardson [(0.02, '3.449e-04', nan), (0.01, '2.149e-05', 4.005), (0.005, '1.342e-06', 4.001)]
+PASS -> RUN_DIR\results_local_caseA\caseA_qtraj_richardson_vortex_none_n3-4_local.json 1156.3 s

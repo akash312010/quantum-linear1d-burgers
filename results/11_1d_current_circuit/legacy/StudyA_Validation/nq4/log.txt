@@ -1,0 +1,35 @@
+[P_succ progress] step 0100/1000  P_strang=0.998939  cum_log10P_DAD=-0.044  shots_needed≈2
+[P_succ progress] step 0200/1000  P_strang=0.998896  cum_log10P_DAD=-0.091  shots_needed≈2
+[P_succ progress] step 0300/1000  P_strang=0.998961  cum_log10P_DAD=-0.138  shots_needed≈2
+[P_succ progress] step 0400/1000  P_strang=0.999135  cum_log10P_DAD=-0.180  shots_needed≈2
+[P_succ progress] step 0500/1000  P_strang=0.999383  cum_log10P_DAD=-0.212  shots_needed≈2
+[P_succ progress] step 0600/1000  P_strang=0.999626  cum_log10P_DAD=-0.234  shots_needed≈2
+[P_succ progress] step 0700/1000  P_strang=0.999756  cum_log10P_DAD=-0.246  shots_needed≈2
+[P_succ progress] step 0800/1000  P_strang=0.999756  cum_log10P_DAD=-0.257  shots_needed≈2
+[P_succ progress] step 0900/1000  P_strang=0.999702  cum_log10P_DAD=-0.268  shots_needed≈2
+[P_succ progress] step 1000/1000  P_strang=0.999638  cum_log10P_DAD=-0.283  shots_needed≈2
+
+======================================================================
+SUCCESS PROBABILITY AUDIT
+======================================================================
+nsteps              = 1000
+dt                  = 0.001
+T                   = 1.0
+forcing_strategy    = strang
+avg P_source        = 1.00000000e+00
+min P_source        = 1.00000000e+00
+avg P_strang (D-A-D)= 9.99349369e-01
+min P_strang (D-A-D)= 9.98895873e-01
+log10 P_total       = -0.2827
+P_total_est         = 5.2157e-01
+shots_needed_est    = 2
+P_strang_total      = 5.2157e-01  (D-A-D only)
+shots_strang_only   = 2  (D-A-D only)
+
+--- Hardware Cost Estimate (Repeat-Until-Success) ---
+mean P_strang per D-A-D step : 0.999349
+mean retries per step         : 1.0007
+total circuit calls  WITH RUS : 1000.7  (linear in nsteps)
+total shots needed   NO  RUS  : 10^0.3  (exponential)
+RUS advantage factor          : 1.916e-03
+(RUS = measure ancilla each step; reset+retry if |1>)

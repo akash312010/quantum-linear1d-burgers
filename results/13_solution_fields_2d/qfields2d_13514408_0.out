@@ -1,0 +1,6 @@
+saved t = 1.0
+saved t = 5.0
+{'t': 1.0, 'split_error': 0.004924975750695266, 'max_abs_error': 0.006912866032842135, 'max_imag': 8.325760415166013e-11, 'energy': 0.1260440453220785, 'u_min': -0.38474191165614546, 'u_max': 1.5493689488999736}
+{'t': 5.0, 'split_error': 0.0026643993727259643, 'max_abs_error': 0.0042079682651554595, 'max_imag': 1.7075118992840223e-10, 'energy': 0.36107069107840906, 'u_min': -0.8728822880289973, 'u_max': 1.4760877446462657}
+difference from the stored run: {'split_error': 0.0, 'energy': 1.1102230246251565e-16, 'logP': 0.0, 'cx': 0}
+PASS -> results_fields_2d_20261215/fields_tg_cosy_n5_dt0.005_13514409 320.5 s

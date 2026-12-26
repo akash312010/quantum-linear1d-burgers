@@ -1,0 +1,40 @@
+{
+ "dt": 0.02,
+ "nu": 0.008,
+ "figure": {
+  "width_bp": 225.8,
+  "height_bp": 241.5,
+  "labels": 27
+ },
+ "circuits": {
+  "C4_advection_2D_4x4": {
+   "check_max_abs_error_vs_caseA_reference": 3.4021815010030383e-16,
+   "drawn_generic_circuit": {
+    "gates": {
+     "cx": 62,
+     "ry": 56,
+     "x": 6
+    },
+    "compiled_cx_opt1": 62
+   },
+   "physical_angle_circuit": {
+    "gates": {
+     "cx": 62,
+     "ry": 18,
+     "x": 6
+    },
+    "compiled_cx_opt1": 62
+   },
+   "per_multiplexer_ops": 16,
+   "per_matching_ops": {
+    "xe": 16,
+    "xo": 20,
+    "ye": 16,
+    "yo": 20
+   }
+  }
+ },
+ "drawn_layout": {
+  "C4_advection_2D_4x4": null
+ }
+}

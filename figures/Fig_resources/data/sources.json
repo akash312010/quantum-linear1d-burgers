@@ -1,0 +1,30 @@
+[
+ {
+  "file": "trotter_K_vs_N.csv",
+  "source": [
+   "results/08_steps_vs_N"
+  ],
+  "note": "matrix study, RCC 13462979-81 (08_Steps_vs_N)"
+ },
+ {
+  "file": "velocity_resources.csv",
+  "source": [
+   "results/02_velocity_independence"
+  ],
+  "note": "RCC 13463690 (02_Velocity_Independence)"
+ },
+ {
+  "file": "fig10_resources.csv",
+  "source": [
+   "results/01_step_resources/newstep_resources.json"
+  ],
+  "note": "local compile (01_Step_Resources)"
+ },
+ {
+  "file": "routed.csv",
+  "source": [
+   "results/03_routing_heavy_hex"
+  ],
+  "note": "RCC 13463643, 13465037 (03_Routing_HeavyHex)"
+ }
+]

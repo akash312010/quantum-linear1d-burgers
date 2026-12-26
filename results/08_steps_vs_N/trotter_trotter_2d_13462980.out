@@ -1,0 +1,12 @@
+start Sun Dec  6 01:14:03 AM EST 2026 which=2d host=cluster-node
+47f20abb90d79e2c5824c37fc742ba2fdd646cb1a091398c2e54394e074dde2e  trotter_steps_vs_N.py
+8c52eb5a08b8c05e3fbae5791f61c939d6e46a14cc1bea4e3d59a8e1ef9bae39  split_map_1d.py
+de3c7877f3b907678e339936e296a9c7de2ce3c71a772f217a4e96999eead602  model_1d.py
+f17ad298bf150fbe703f78940f69949bf65ee413adc1fcdbb50c127c1a666c48  qsp_diffusion.py
+51df89ce3513f72d4e3e96e286185c45ab327b805d4c032293e64785fda7a3fa  gatelevel_1d.py
+083f4d948d02ece268f2d33145134f2a3f383e0e640648ec08f37c4227f9cdc8  model_2d.py
+2D 16 C=38.8 ratio=4.00 {'0.01': 63, '0.001': 197, '0.0001': 623} 0.4 s
+2D 32 C=181 ratio=4.00 {'0.01': 135, '0.001': 426, '0.0001': 1347} 0.9 s
+2D 64 C=760 ratio=4.00 {'0.01': 276, '0.001': 872, '0.0001': 2758} 3.3 s
+done 7.0
+end Sun Dec  6 01:14:10 AM EST 2026

@@ -1,0 +1,7 @@
+# Label positions adjusted by hand after export (14 Dec 2026): legend rows aligned with their symbols,
+# panel letters and y-labels kept inside the canvas. make_previews.py applies each line (old<TAB>new)
+# to out/<name>_overpic.tex after every MATLAB export.
+\qleg{41.29}{66.01}{TG $8^2$}	\qleg{41.29}{65.55}{TG $8^2$}
+\qleg{41.29}{61.19}{vortex $16^2$}	\qleg{41.29}{61.19}{V $16^2$}
+\qleg{27.81}{30.76}{uniform, Fourier}	\qleg{27.81}{30.42}{uniform, Fourier}
+\qleg{77.81}{30.93}{exact $P$}	\qleg{77.81}{30.45}{exact $P$}

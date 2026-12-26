@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "host": "cluster-node",
+  "time": "2026-12-01 11:08:19",
+  "sha256": "669910ed37a531dec369e07094e4de0543d6507fd3772548ec770a07f123a207",
+  "sha256_model_2d": "083f4d948d02ece268f2d33145134f2a3f383e0e640648ec08f37c4227f9cdc8",
+  "qiskit": "2.2.3",
+  "qiskit_aer": "0.17.2",
+  "slurm_job_id": "13442464",
+  "standalone_kernel_qubits_initially_zero": false,
+  "sha256_r4_caseA_structured.py": "1145f701cabb94b4eafc008300cad9a9cb862e72c37e6d37ecbb5f3db5779bf5",
+  "sha256_caseA_step_2d.py": "e5040fd559a611459e5f310e9346f6f6710b40fc997ab1973d9aeb379edfeb72",
+  "sha256_caseA_mux_2d.py": "a2b18762f478dbbd425abd5a8ccac88ba5eefe6beb7756397e6a35a490950ca8",
+  "sha256_caseA_2d_qiskit.py": "8b508a5c2263a817d95603fc41db7662af0dad4455da06db479bed8048c179e4",
+  "sha256_r4_ibmfake_structured.py": "053fa5adcf5af01758cad565c18960885c17de5fee729dc2467c5c1508d51fc6",
+  "sha256_ibm_fake_device.py": "4c4f598e3c505b6cc6bbac0a223bf323bf200ab55e4793ce6a470b7d02f484ad",
+  "qiskit_ibm_runtime": "0.43.1"
+ },
+ "args": {
+  "mode": "local",
+  "backends": [
+   "FakeFez",
+   "FakeMarrakesh",
+   "FakeTorino",
+   "FakeBrisbane"
+  ],
+  "shots": 20000,
+  "seed": 4242,
+  "tag": "s0",
+  "out": "RUN_DIR/results_2d"
+ },
+ "dt": 0.02,
+ "P_ref": 0.9874855396632856,
+ "exact_checks": [
+  {
+   "variant": "A_mux",
+   "probes": 20,
+   "max_component_error": 1.1938117621230078e-14,
+   "ancilla_residue": 0.0,
+   "success_probability_error": 8.881784197001252e-16
+  },
+  {
+   "variant": "A_orig",
+   "probes": 20,
+   "max_component_error": 1.0764567409633296e-13,
+   "ancilla_residue": 0.0,
+   "success_probability_error": 7.771561172376096e-16
+  }
+ ],
+ "targets": {
+  "fourier": {
+   "tvd_ideal_vs_uniform": 0.7499644689119394
+  },
+  "position": {
+   "tvd_ideal_vs_uniform": 0.44662863600620817
+  }
+ },
+ "rows": [
+  {
+   "variant": "A_mux",
+   "basis": "fourier",
+   "ideal": {
+    "shots": 20000,
+    "accepted": 19773,
+    "acceptance": 0.98865,
+    "P_ref": 0.9874855396632856,
+    "z": 1.4813860913687644,
+    "tvd_conditional_on_acceptance": 0.0070267597923474225,
+    "tvd_shot_bound": 0.01377143988537371,
+    "simulator": {
+     "method": "statevector",
+     "num_qubits_simulated": 5,
+     "active_input_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "noise": "ideal",
+     "seed_simulator": 4242
+    }
+   }
+  },
+  {
+   "variant": "A_mux",
+   "basis": "position",
+   "ideal": {
+    "shots": 20000,
+    "accepted": 19773,
+    "acceptance": 0.98865,
+    "P_ref": 0.9874855396632856,
+    "z": 1.4813860913687644,
+    "tvd_conditional_on_acceptance": 0.0106500476213886,
+    "tvd_shot_bound": 0.01377143988537371,
+    "simulator": {
+     "method": "statevector",
+     "num_qubits_simulated": 5,
+     "active_input_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "noise": "ideal",
+     "seed_simulator": 4242
+    }
+   }
+  },
+  {
+   "variant": "A_orig",
+   "basis": "fourier",
+   "ideal": {
+    "shots": 20000,
+    "accepted": 19773,
+    "acceptance": 0.98865,
+    "P_ref": 0.9874855396632856,
+    "z": 1.4813860913687644,
+    "tvd_conditional_on_acceptance": 0.0070267597923474225,
+    "tvd_shot_bound": 0.01377143988537371,
+    "simulator": {
+     "method": "statevector",
+     "num_qubits_simulated": 5,
+     "active_input_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "noise": "ideal",
+     "seed_simulator": 4242
+    }
+   }
+  },
+  {
+   "variant": "A_orig",
+   "basis": "position",
+   "ideal": {
+    "shots": 20000,
+    "accepted": 19773,
+    "acceptance": 0.98865,
+    "P_ref": 0.9874855396632856,
+    "z": 1.4813860913687644,
+    "tvd_conditional_on_acceptance": 0.0106500476213886,
+    "tvd_shot_bound": 0.01377143988537371,
+    "simulator": {
+     "method": "statevector",
+     "num_qubits_simulated": 5,
+     "active_input_qubits": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "noise": "ideal",
+     "seed_simulator": 4242
+    }
+   }
+  }
+ ],
+ "status": "PASS",
+ "seconds": 9.9
+}

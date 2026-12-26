@@ -1,0 +1,58 @@
+[
+ {
+  "file": "A_solution_nq4.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyA_Validation/nq4/studyA_nq4_csv/solution.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "A_metrics_nq4.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyA_Validation/nq4/studyA_nq4_csv/metrics.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "B_convergence_nq4.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyB_Convergence/nq4/studyB_nq4_csv/convergence.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "B_richardson_nq4.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyB_Convergence/nq4/studyB_nq4_csv/richardson.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "A_solution_nq5.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyA_Validation/nq5/studyA_nq5_csv/solution.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "A_metrics_nq5.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyA_Validation/nq5/studyA_nq5_csv/metrics.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "B_convergence_nq5.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyB_Convergence/nq5/studyB_nq5_csv/convergence.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ },
+ {
+  "file": "B_richardson_nq5.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/StudyB_Convergence/nq5/studyB_nq5_csv/richardson.csv"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2"
+ }
+]

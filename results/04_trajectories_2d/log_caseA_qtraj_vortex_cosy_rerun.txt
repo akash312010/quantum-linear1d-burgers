@@ -1,0 +1,5 @@
+3 order 0.02 -> 0.01 2.001
+3 order 0.01 -> 0.005 2.0
+4 order 0.02 -> 0.01 2.003
+4 order 0.01 -> 0.005 2.001
+PASS -> results_local_caseA\caseA_qtraj_qiskit_A_mux_vortex_cosy_n3-4_dt0.02-0.01-0.005_local.json 667.6 s

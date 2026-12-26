@@ -1,0 +1,2 @@
+dt,P_ref,shots,max_component_error,ancilla_residue,success_probability_error,depth_full,measure,reset
+0.02,0.9874855396632856,20000,1.1938117621230078e-14,0.0,8.881784197001252e-16,501,16,12

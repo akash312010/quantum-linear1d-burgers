@@ -1,0 +1,71 @@
+% Fig_2D_resolution_overpic.tex -- written by fk_export.m on 2026-12-16 12:10
+% Canvas 17.8 x 12.6 cm; overpic unit = 1% of 17.8 cm. Text sizes: \qfigsizes{9}{9}.
+% Positions are computed from the MATLAB axes; adjust by eye with \qfiggrid if needed.
+\begin{qfigure}[width=\textwidth]{Fig_2D_resolution.pdf}
+  % ---- panel a ----
+  \qxt{9.83}{41.15}{0}
+  \qxt{22.68}{41.15}{0.5}
+  \qxt{35.53}{41.15}{1}
+  \qyt{9.27}{41.71}{0}
+  \qyt{9.27}{54.56}{0.5}
+  \qyt{9.27}{67.42}{1}
+  \qxl{22.68}{38.58}{$x$}
+  \qyl{4.03}{54.56}{$y$}
+  \qpanel{3.14}{69.87}{a}
+  % ---- panel b ----
+  \qxt{63.26}{41.15}{0.0025}
+  \qxt{73.89}{41.15}{0.005}
+  \qxt{84.53}{41.15}{0.01}
+  \qxt{95.17}{41.15}{0.02}
+  \qyt{59.27}{41.71}{\qsci{10}{-8}}
+  \qyt{59.27}{48.14}{\qsci{10}{-6}}
+  \qyt{59.27}{54.56}{\qsci{10}{-4}}
+  \qyt{59.27}{60.99}{\qsci{10}{-2}}
+  \qyt{59.27}{67.42}{\qsci{10}{0}}
+  \qxl{79.21}{38.58}{$\Delta t$}
+  \qyl{51.89}{54.56}{error at $T{=}5$}
+  \qpanel{51.00}{69.87}{b}
+  \qleg{65.45}{65.55}{$\cos 2\pi y$}
+  \qleg{65.45}{63.60}{$\sin 2\pi x\,\cos 2\pi y$}
+  \qleg{65.45}{61.19}{unforced}
+  \qleg{88.20}{51.15}{TG}
+  \qleg{88.20}{48.74}{vortex}
+  \qleg{88.20}{46.34}{base step}
+  \qleg{88.20}{43.93}{Richardson}
+  % ---- panel c ----
+  \qxt{14.04}{5.90}{16}
+  \qxt{24.17}{5.90}{32}
+  \qxt{34.31}{5.90}{64}
+  \qxt{44.45}{5.90}{128}
+  \qyt{9.27}{8.80}{\qsci{10}{-3}}
+  \qyt{9.27}{16.59}{\qsci{10}{-2}}
+  \qyt{9.27}{24.38}{\qsci{10}{-1}}
+  \qyt{9.27}{32.16}{\qsci{10}{0}}
+  \qxl{29.21}{3.33}{$N$}
+  \qyl{1.89}{19.31}{spatial error}
+  \qpanel{1.00}{34.62}{c}
+  \qleg{15.45}{12.36}{$\nu{=}0.008$, $\cos 2\pi y$}
+  \qleg{15.45}{10.15}{$\nu{=}0.008$, unforced}
+  \qleg{15.45}{8.05}{$\nu{=}0.002$, $\cos 2\pi y$}
+  % ---- panel d ----
+  \qxt{64.04}{5.90}{16}
+  \qxt{74.17}{5.90}{32}
+  \qxt{84.31}{5.90}{64}
+  \qxt{94.45}{5.90}{128}
+  \qyt{59.27}{11.32}{\qsci{10}{-3}}
+  \qyt{59.27}{18.27}{\qsci{10}{-2}}
+  \qyt{59.27}{25.21}{\qsci{10}{-1}}
+  \qyt{59.27}{32.16}{\qsci{10}{0}}
+  \qxl{79.21}{3.33}{$N$}
+  \qyl{51.89}{19.31}{error at $T{=}5$}
+  \qpanel{51.00}{34.62}{d}
+  \qleg{77.81}{13.48}{$\Delta t{=}0.02$}
+  \qleg{77.81}{11.07}{$\Delta t{=}0.01$}
+  \qleg{77.81}{8.67}{$\Delta t{=}0.005$}
+  \qleg{90.73}{13.48}{splitting}
+  \qleg{90.73}{11.07}{total}
+  \qtxt[l]{39.19}{42.09}{\ensuremath{-}12}
+  \qtxt[l]{39.19}{54.56}{0}
+  \qtxt[l]{39.19}{67.04}{12}
+  \qtxt[b]{37.61}{68.09}{$\omega$}
+\end{qfigure}

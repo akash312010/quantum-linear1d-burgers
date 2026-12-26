@@ -1,0 +1,37 @@
+[
+ {
+  "file": "fig9_shots_ideal.csv",
+  "source": [
+   "results/09_shot_sampling"
+  ],
+  "note": "09_Shot_Sampling"
+ },
+ {
+  "file": "fig9_shots_noise.csv",
+  "source": [
+   "results/09_shot_sampling"
+  ],
+  "note": "09_Shot_Sampling (generic depolarizing, category 3)"
+ },
+ {
+  "file": "caseA_noise_metrics.csv",
+  "source": [
+   "results/10_noise_models"
+  ],
+  "note": "RCC 13442464 (10_IBM_Noise_FakeBackend), category 3"
+ },
+ {
+  "file": "caseA_noise_histograms.csv",
+  "source": [
+   "results/10_noise_models"
+  ],
+  "note": "RCC 13442464, category 3"
+ },
+ {
+  "file": "noise_reference.csv",
+  "source": [
+   "results/10_noise_models/r4_caseA_structured_run_R4A_13442464.json"
+  ],
+  "note": "RCC 13442464: exact acceptance P_ref and exact-check results of the current step (variant A_mux only), category 2/3"
+ }
+]

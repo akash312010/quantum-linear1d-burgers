@@ -1,0 +1,6 @@
+# Label positions adjusted by hand after export (14 Dec 2026): legend rows aligned with their symbols,
+# panel letters and y-labels kept inside the canvas. make_previews.py applies each line (old<TAB>new)
+# to out/<name>_overpic.tex after every MATLAB export.
+\qleg{65.45}{66.01}{$\cos 2\pi y$}	\qleg{65.45}{65.55}{$\cos 2\pi y$}
+\qleg{15.45}{9.95}{$\nu{=}0.008$, unforced}	\qleg{15.45}{10.15}{$\nu{=}0.008$, unforced}
+\qleg{15.45}{7.54}{$\nu{=}0.002$, $\cos 2\pi y$}	\qleg{15.45}{8.05}{$\nu{=}0.002$, $\cos 2\pi y$}

@@ -1,0 +1,2 @@
+dt,T,nsteps,forcing_strategy,chunk_m,avg_P_source,min_P_source,avg_P_strang,min_P_strang,log10_P_total,P_total_est,shots_needed_est,P_strang_total_est,shots_strang_only_est
+0.001,1.0,1000,strang,4,1.0,1.0,0.9992340669835892,0.9987145513880453,-0.33280251947142264,0.46472654565151045,3,0.46472654565151045,3

@@ -1,0 +1,62 @@
+== job 13442464 on cluster-node at Tue Dec  1 11:07:53 AM EST 2026 in RUN_DIR
+python 3.9.25 numpy 2.0.2 scipy 1.13.1 qiskit 2.2.3 aer 0.17.2 ibm-runtime 0.43.1
+e5040fd559a611459e5f310e9346f6f6710b40fc997ab1973d9aeb379edfeb72  caseA_step_2d.py
+1145f701cabb94b4eafc008300cad9a9cb862e72c37e6d37ecbb5f3db5779bf5  r4_caseA_structured.py
+64629b9bba1e068da71a86399f6d1e80a59b0ee58bdfad56be6ccabcec604493  caseA_qtraj_2d.py
+a2b18762f478dbbd425abd5a8ccac88ba5eefe6beb7756397e6a35a490950ca8  caseA_mux_2d.py
+8b508a5c2263a817d95603fc41db7662af0dad4455da06db479bed8048c179e4  caseA_2d_qiskit.py
+669910ed37a531dec369e07094e4de0543d6507fd3772548ec770a07f123a207  circuit_tools_2d.py
+083f4d948d02ece268f2d33145134f2a3f383e0e640648ec08f37c4227f9cdc8  model_2d.py
+053fa5adcf5af01758cad565c18960885c17de5fee729dc2467c5c1508d51fc6  r4_ibmfake_structured.py
+4c4f598e3c505b6cc6bbac0a223bf323bf200ab55e4793ce6a470b7d02f484ad  ibm_fake_device.py
+== S0
+targets {'fourier': 0.75, 'position': 0.4466} P_ref 0.98748554 | exact [('A_mux', '1.2e-14'), ('A_orig', '1.1e-13')]
+A_mux fourier {'acceptance': 0.9887, 'z': 1.4814, 'tvd_conditional_on_acceptance': 0.007}
+A_mux position {'acceptance': 0.9887, 'z': 1.4814, 'tvd_conditional_on_acceptance': 0.0107}
+A_orig fourier {'acceptance': 0.9887, 'z': 1.4814, 'tvd_conditional_on_acceptance': 0.007}
+A_orig position {'acceptance': 0.9887, 'z': 1.4814, 'tvd_conditional_on_acceptance': 0.0107}
+PASS -> RUN_DIR/results_2d/r4_caseA_structured_local_s0_13442464.json
+== R4A
+targets {'fourier': 0.75, 'position': 0.4466} P_ref 0.98748554 | exact [('A_mux', '1.2e-14'), ('A_orig', '1.1e-13')]
+FakeFez A_mux fourier {'two_qubit': 164, 'depth': 501, 'esp': 0.5373884780192795, 'noisy_tvd': 0.19503131131450002, 'noisy_acc': 0.79665}
+FakeFez A_mux position {'two_qubit': 166, 'depth': 510, 'esp': 0.533683325678266, 'noisy_tvd': 0.11988082224720605, 'noisy_acc': 0.7962}
+FakeFez A_orig fourier {'two_qubit': 3042, 'depth': 9830, 'esp': 5.4661057298860945e-05, 'noisy_tvd': None, 'noisy_acc': None}
+FakeFez A_orig position {'two_qubit': 3044, 'depth': 9836, 'esp': 5.42590439447158e-05, 'noisy_tvd': None, 'noisy_acc': None}
+FakeMarrakesh A_mux fourier {'two_qubit': 164, 'depth': 502, 'esp': 0.6429720507698526, 'noisy_tvd': 0.15692604386450093, 'noisy_acc': 0.8432}
+FakeMarrakesh A_mux position {'two_qubit': 166, 'depth': 518, 'esp': 0.6400231681422027, 'noisy_tvd': 0.0956130600905669, 'noisy_acc': 0.84505}
+FakeMarrakesh A_orig fourier {'two_qubit': 3042, 'depth': 9886, 'esp': 0.001684646050412881, 'noisy_tvd': None, 'noisy_acc': None}
+FakeMarrakesh A_orig position {'two_qubit': 3044, 'depth': 9892, 'esp': 0.0016769881438003062, 'noisy_tvd': None, 'noisy_acc': None}
+FakeTorino A_mux fourier {'two_qubit': 164, 'depth': 494, 'esp': 0.42170363741560807, 'noisy_tvd': 0.24178162466814695, 'noisy_acc': 0.7088}
+FakeTorino A_mux position {'two_qubit': 166, 'depth': 507, 'esp': 0.41791889885694206, 'noisy_tvd': 0.15988460836812296, 'noisy_acc': 0.70605}
+FakeTorino A_orig fourier {'two_qubit': 3041, 'depth': 9831, 'esp': 9.590514462095002e-06, 'noisy_tvd': None, 'noisy_acc': None}
+FakeTorino A_orig position {'two_qubit': 3043, 'depth': 9838, 'esp': 9.502454511637526e-06, 'noisy_tvd': None, 'noisy_acc': None}
+FakeBrisbane A_mux fourier {'two_qubit': 164, 'depth': 625, 'esp': 0.28172334441750096, 'noisy_tvd': 0.3354626472740493, 'noisy_acc': 0.6313}
+FakeBrisbane A_mux position {'two_qubit': 166, 'depth': 642, 'esp': 0.2789319445533004, 'noisy_tvd': 0.20289185958649247, 'noisy_acc': 0.62935}
+FakeBrisbane A_orig fourier {'two_qubit': 3042, 'depth': 11116, 'esp': 1.5886763791515808e-09, 'noisy_tvd': None, 'noisy_acc': None}
+FakeBrisbane A_orig position {'two_qubit': 3044, 'depth': 11122, 'esp': 1.5667790142645786e-09, 'noisy_tvd': None, 'noisy_acc': None}
+PASS -> RUN_DIR/results_2d/r4_caseA_structured_run_R4A_13442464.json
+== QA1
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.001248129591318931, 'max_abs_vs_run_caseA': 7.342366991001766e-12, 'max_step_err_vs_matrix': 4.671867142024904e-12, 'log_total_P': -3.2192729355220986, 'mean_P': 0.987223014636533, 'E_final': 0.3663069333954909, 'cx_per_step_compiled': 432, 'seconds': 23.4}
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.00031173040197185465, 'max_abs_vs_run_caseA': 7.0203762395731415e-12, 'max_step_err_vs_matrix': 4.4677866990255736e-12, 'log_total_P': -3.219224227075403, 'mean_P': 0.9935866597737826, 'E_final': 0.3663402876096772, 'cx_per_step_compiled': 432, 'seconds': 39.4}
+3 order 0.02 -> 0.01 2.001
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.00921646329843358, 'max_abs_vs_run_caseA': 3.251430718265845e-12, 'max_step_err_vs_matrix': 2.140334749321488e-12, 'log_total_P': -3.2099281347551325, 'mean_P': 0.9872608361967411, 'E_final': 0.36256243827327606, 'cx_per_step_compiled': 1336, 'seconds': 54.2}
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.0023001066315777325, 'max_abs_vs_run_caseA': 6.881599561259043e-13, 'max_step_err_vs_matrix': 4.3530535509845825e-13, 'log_total_P': -3.209496079472385, 'mean_P': 0.9936062191024434, 'E_final': 0.3627426144164504, 'cx_per_step_compiled': 1336, 'seconds': 108.2}
+4 order 0.02 -> 0.01 2.003
+PASS -> RUN_DIR/results_2d/caseA_qtraj_qiskit_A_mux_tg_cosy_n3-4_dt0.02-0.01_13442464.json 225.8 s
+== QA2
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'none', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.00328178522572464, 'max_abs_vs_run_caseA': 5.214927921115338e-12, 'max_step_err_vs_matrix': 9.723326602089255e-12, 'log_total_P': -2.1810350151048077, 'mean_P': 0.9913454164170418, 'E_final': 0.056462295737997145, 'cx_per_step_compiled': 432, 'seconds': 22.1, 'norm_decay_check': 1.1213252548714081e-13}
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'none', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.0008196058811946021, 'max_abs_vs_run_caseA': 4.979498491503967e-12, 'max_step_err_vs_matrix': 9.311182728223103e-12, 'log_total_P': -2.181057306992978, 'mean_P': 0.9956553388966656, 'E_final': 0.05646103710089209, 'cx_per_step_compiled': 432, 'seconds': 41.3, 'norm_decay_check': 1.484923295436147e-14}
+3 order 0.02 -> 0.01 2.001
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'none', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.023127532084923796, 'max_abs_vs_run_caseA': 2.436152494902799e-12, 'max_step_err_vs_matrix': 4.535688228986776e-12, 'log_total_P': -2.1638450956637025, 'mean_P': 0.9914137236080918, 'E_final': 0.05744126817529618, 'cx_per_step_compiled': 1336, 'seconds': 56.5, 'norm_decay_check': 1.7399970353437766e-13}
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'none', 'velocity': 'tg', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.005765031092864622, 'max_abs_vs_run_caseA': 5.428221512859705e-13, 'max_step_err_vs_matrix': 1.0692664827843503e-12, 'log_total_P': -2.163769106210461, 'mean_P': 0.995689796051782, 'E_final': 0.057445633271865554, 'cx_per_step_compiled': 1336, 'seconds': 113.1, 'norm_decay_check': 1.4339918141814678e-13}
+4 order 0.02 -> 0.01 2.004
+PASS -> RUN_DIR/results_2d/caseA_qtraj_qiskit_A_mux_tg_none_n3-4_dt0.02-0.01_13442464.json 233.6 s
+== QA3
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'vortex', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.001297215855470126, 'max_abs_vs_run_caseA': 2.1826981989866054e-12, 'max_step_err_vs_matrix': 1.3654824622664713e-12, 'log_total_P': -3.1527727758884017, 'mean_P': 0.9874862872192112, 'E_final': 0.3812465908843844, 'cx_per_step_compiled': 432, 'seconds': 28.1}
+{'n': 3, 'grid': '8x8', 'qubits': 7, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'vortex', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.0003239679883056818, 'max_abs_vs_run_caseA': 7.334896047426747e-12, 'max_step_err_vs_matrix': 4.695185903385758e-12, 'log_total_P': -3.1527779710249755, 'mean_P': 0.9937188699092406, 'E_final': 0.3812455341280884, 'cx_per_step_compiled': 432, 'seconds': 53.1}
+3 order 0.02 -> 0.01 2.001
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.02, 'steps': 250, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'vortex', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.009241592427053578, 'max_abs_vs_run_caseA': 3.268497749304345e-11, 'max_step_err_vs_matrix': 2.0793165394721232e-11, 'log_total_P': -3.1391394995817343, 'mean_P': 0.9875388957208872, 'E_final': 0.3814519181253559, 'cx_per_step_compiled': 1336, 'seconds': 90.2}
+{'n': 4, 'grid': '16x16', 'qubits': 9, 'dt': 0.01, 'steps': 500, 'T': 5.0, 'forcing': 'cosy', 'velocity': 'vortex', 'variant': 'A_mux', 'engine': 'qiskit', 'opt': 1, 'split_error_vs_caseA_semidiscrete': 0.0023056188359381886, 'max_abs_vs_run_caseA': 6.30164676347345e-11, 'max_step_err_vs_matrix': 4.0072269954575986e-11, 'log_total_P': -3.1394776936738413, 'mean_P': 0.9937449898882373, 'E_final': 0.3814439716479367, 'cx_per_step_compiled': 1336, 'seconds': 180.6}
+4 order 0.02 -> 0.01 2.003
+PASS -> RUN_DIR/results_2d/caseA_qtraj_qiskit_A_mux_vortex_cosy_n3-4_dt0.02-0.01_13442464.json 352.5 s
+== ALL R4A/QA STAGES COMPLETED at Tue Dec  1 11:26:39 AM EST 2026

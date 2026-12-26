@@ -1,0 +1,51 @@
+{
+ "dt": 0.02,
+ "nu": 0.008,
+ "figure": {
+  "width_bp": 244.9,
+  "height_bp": 292.5,
+  "labels": 29
+ },
+ "circuits": {
+  "C1_step_1D_n4": {
+   "check_diffusion_branch_max_abs_error": 3.3306690738754696e-16,
+   "diffusion_half_step": {
+    "gates": {
+     "measure": 10,
+     "reset": 10,
+     "cx": 6,
+     "ccry": 6,
+     "cry": 4
+    },
+    "compiled_cx_opt1": 62
+   },
+   "diffusion_factors": 10,
+   "qft": {
+    "gates": {
+     "qft": 1
+    },
+    "compiled_cx_opt1": 18
+   },
+   "advection_step_physical": {
+    "gates": {
+     "cx": 26,
+     "ry": 15,
+     "x": 2,
+     "ccx": 2,
+     "mcx": 2
+    },
+    "compiled_cx_opt1": 64
+   },
+   "state_preparation_generic": {
+    "gates": {
+     "state_preparation": 1
+    },
+    "compiled_cx_opt1": 11
+   },
+   "qubits": 5
+  }
+ },
+ "drawn_layout": {
+  "C1_step_1D_n4": null
+ }
+}

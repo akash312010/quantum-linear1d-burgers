@@ -1,0 +1,152 @@
+Core + harness loaded. RESULTS_ROOT = RUN_DIR/results_appendix_rerun_20261214/paper_results_run
+[A] NQ=4: quantum evolution dt=0.001, T=1.0 ...
+[P_succ progress] step 0100/1000  P_strang=0.998909  cum_log10P_DAD=-0.044  shots_needed≈2
+[P_succ progress] step 0100/1000  P_strang=0.998909  cum_log10P_DAD=-0.044  shots_needed≈2
+[P_succ progress] step 0200/1000  P_strang=0.998808  cum_log10P_DAD=-0.094  shots_needed≈2
+[P_succ progress] step 0200/1000  P_strang=0.998808  cum_log10P_DAD=-0.094  shots_needed≈2
+[P_succ progress] step 0300/1000  P_strang=0.998776  cum_log10P_DAD=-0.147  shots_needed≈2
+[P_succ progress] step 0300/1000  P_strang=0.998776  cum_log10P_DAD=-0.147  shots_needed≈2
+[P_succ progress] step 0400/1000  P_strang=0.998839  cum_log10P_DAD=-0.199  shots_needed≈2
+[P_succ progress] step 0400/1000  P_strang=0.998839  cum_log10P_DAD=-0.199  shots_needed≈2
+[P_succ progress] step 0500/1000  P_strang=0.999082  cum_log10P_DAD=-0.245  shots_needed≈2
+[P_succ progress] step 0500/1000  P_strang=0.999082  cum_log10P_DAD=-0.245  shots_needed≈2
+[P_succ progress] step 0600/1000  P_strang=0.999503  cum_log10P_DAD=-0.276  shots_needed≈2
+[P_succ progress] step 0600/1000  P_strang=0.999503  cum_log10P_DAD=-0.276  shots_needed≈2
+[P_succ progress] step 0700/1000  P_strang=0.999787  cum_log10P_DAD=-0.290  shots_needed≈2
+[P_succ progress] step 0700/1000  P_strang=0.999787  cum_log10P_DAD=-0.290  shots_needed≈2
+[P_succ progress] step 0800/1000  P_strang=0.999769  cum_log10P_DAD=-0.299  shots_needed≈2
+[P_succ progress] step 0800/1000  P_strang=0.999769  cum_log10P_DAD=-0.299  shots_needed≈2
+[P_succ progress] step 0900/1000  P_strang=0.999670  cum_log10P_DAD=-0.312  shots_needed≈3
+[P_succ progress] step 0900/1000  P_strang=0.999670  cum_log10P_DAD=-0.312  shots_needed≈3
+[P_succ progress] step 1000/1000  P_strang=0.999610  cum_log10P_DAD=-0.327  shots_needed≈3
+[P_succ progress] step 1000/1000  P_strang=0.999610  cum_log10P_DAD=-0.327  shots_needed≈3
+
+======================================================================
+SUCCESS PROBABILITY AUDIT
+======================================================================
+nsteps              = 1000
+dt                  = 0.001
+T                   = 1.0
+forcing_strategy    = strang
+avg P_source        = 1.00000000e+00
+min P_source        = 1.00000000e+00
+avg P_strang (D-A-D)= 9.99246632e-01
+min P_strang (D-A-D)= 9.98775511e-01
+log10 P_total       = -0.3273
+P_total_est         = 4.7061e-01
+shots_needed_est    = 3
+P_strang_total      = 4.7061e-01  (D-A-D only)
+shots_strang_only   = 3  (D-A-D only)
+
+--- Hardware Cost Estimate (Repeat-Until-Success) ---
+mean P_strang per D-A-D step : 0.999247
+mean retries per step         : 1.0008
+total circuit calls  WITH RUS : 1000.8  (linear in nsteps)
+total shots needed   NO  RUS  : 10^0.3  (exponential)
+RUS advantage factor          : 2.123e-03
+(RUS = measure ancilla each step; reset+retry if |1>)
+    {'nq': 4, 'dt': 0.001, 'T': 1.0, 'L2_vs_matched': 2.564127846220501e-05, 'Linf_vs_matched': 2.51663920579914e-05, 'L2_vs_DOP853': 2.5736806350300325e-05, 'Linf_vs_DOP853': 2.5467669666995486e-05, 'avg_P_DAD': 0.9992466317484222, 'min_P_DAD': 0.9987755106781631}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyA_Validation/nq4/studyA_nq4_csv/
+[A] NQ=5: quantum evolution dt=0.001, T=1.0 ...
+[P_succ progress] step 0100/1000  P_strang=0.998872  cum_log10P_DAD=-0.045  shots_needed≈2
+[P_succ progress] step 0100/1000  P_strang=0.998872  cum_log10P_DAD=-0.045  shots_needed≈2
+[P_succ progress] step 0200/1000  P_strang=0.998770  cum_log10P_DAD=-0.097  shots_needed≈2
+[P_succ progress] step 0200/1000  P_strang=0.998770  cum_log10P_DAD=-0.097  shots_needed≈2
+[P_succ progress] step 0300/1000  P_strang=0.998715  cum_log10P_DAD=-0.152  shots_needed≈2
+[P_succ progress] step 0300/1000  P_strang=0.998715  cum_log10P_DAD=-0.152  shots_needed≈2
+[P_succ progress] step 0400/1000  P_strang=0.998827  cum_log10P_DAD=-0.206  shots_needed≈2
+[P_succ progress] step 0400/1000  P_strang=0.998827  cum_log10P_DAD=-0.206  shots_needed≈2
+[P_succ progress] step 0500/1000  P_strang=0.999287  cum_log10P_DAD=-0.248  shots_needed≈2
+[P_succ progress] step 0500/1000  P_strang=0.999287  cum_log10P_DAD=-0.248  shots_needed≈2
+[P_succ progress] step 0600/1000  P_strang=0.999799  cum_log10P_DAD=-0.267  shots_needed≈2
+[P_succ progress] step 0600/1000  P_strang=0.999799  cum_log10P_DAD=-0.267  shots_needed≈2
+[P_succ progress] step 0700/1000  P_strang=0.999724  cum_log10P_DAD=-0.275  shots_needed≈2
+[P_succ progress] step 0700/1000  P_strang=0.999724  cum_log10P_DAD=-0.275  shots_needed≈2
+[P_succ progress] step 0800/1000  P_strang=0.999537  cum_log10P_DAD=-0.292  shots_needed≈2
+[P_succ progress] step 0800/1000  P_strang=0.999537  cum_log10P_DAD=-0.292  shots_needed≈2
+[P_succ progress] step 0900/1000  P_strang=0.999524  cum_log10P_DAD=-0.313  shots_needed≈3
+[P_succ progress] step 0900/1000  P_strang=0.999524  cum_log10P_DAD=-0.313  shots_needed≈3
+[P_succ progress] step 1000/1000  P_strang=0.999548  cum_log10P_DAD=-0.333  shots_needed≈3
+[P_succ progress] step 1000/1000  P_strang=0.999548  cum_log10P_DAD=-0.333  shots_needed≈3
+
+======================================================================
+SUCCESS PROBABILITY AUDIT
+======================================================================
+nsteps              = 1000
+dt                  = 0.001
+T                   = 1.0
+forcing_strategy    = strang
+avg P_source        = 1.00000000e+00
+min P_source        = 1.00000000e+00
+avg P_strang (D-A-D)= 9.99234067e-01
+min P_strang (D-A-D)= 9.98714551e-01
+log10 P_total       = -0.3328
+P_total_est         = 4.6473e-01
+shots_needed_est    = 3
+P_strang_total      = 4.6473e-01  (D-A-D only)
+shots_strang_only   = 3  (D-A-D only)
+
+--- Hardware Cost Estimate (Repeat-Until-Success) ---
+mean P_strang per D-A-D step : 0.999234
+mean retries per step         : 1.0008
+total circuit calls  WITH RUS : 1000.8  (linear in nsteps)
+total shots needed   NO  RUS  : 10^0.3  (exponential)
+RUS advantage factor          : 2.150e-03
+(RUS = measure ancilla each step; reset+retry if |1>)
+    {'nq': 5, 'dt': 0.001, 'T': 1.0, 'L2_vs_matched': 0.00012920902459148155, 'Linf_vs_matched': 0.0001315933098419133, 'L2_vs_DOP853': 0.00012886650031562635, 'Linf_vs_DOP853': 0.00013205434648853163, 'avg_P_DAD': 0.9992340669835892, 'min_P_DAD': 0.9987145513880453}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyA_Validation/nq5/studyA_nq5_csv/
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyA_Validation/studyA_summary_csv/
+[B] NQ=4 dt=0.01 ...
+[B] NQ=4 dt=0.005 ...
+[B] NQ=4 dt=0.0025 ...
+[B] NQ=4 dt=0.00125 ...
+   nq       dt    L2_err  order_obs
+0   4  0.01000  0.002575        NaN
+1   4  0.00500  0.000643   2.000534
+2   4  0.00250  0.000161   2.000134
+3   4  0.00125  0.000040   2.000034
+   nq  dt_fine  dt_coarse  L2_err_fine  L2_err_richardson
+0   4  0.00500     0.0100     0.000643       1.987585e-06
+1   4  0.00250     0.0050     0.000161       1.241108e-07
+2   4  0.00125     0.0025     0.000040       7.780751e-09
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyB_Convergence/nq4/studyB_nq4_csv/
+[B] NQ=5 dt=0.01 ...
+[B] NQ=5 dt=0.005 ...
+[B] NQ=5 dt=0.0025 ...
+[B] NQ=5 dt=0.00125 ...
+   nq       dt    L2_err  order_obs
+0   5  0.01000  0.012889        NaN
+1   5  0.00500  0.003222   2.000196
+2   5  0.00250  0.000805   2.000065
+3   5  0.00125  0.000201   2.000017
+   nq  dt_fine  dt_coarse  L2_err_fine  L2_err_richardson
+0   5  0.00500     0.0100     0.003222       5.155181e-05
+1   5  0.00250     0.0050     0.000805       3.211073e-06
+2   5  0.00125     0.0025     0.000201       2.004783e-07
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyB_Convergence/nq5/studyB_nq5_csv/
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/H/StudyB_Convergence/studyB_summary_csv/
+Study B done.
+Part H done {"nq4": {"L2_vs_matched": 2.564127846220501e-05, "L2_vs_DOP853": 2.5736806350300325e-05, "avg_P_DAD": 0.9992466317484222, "min_P_DAD": 0.9987755106781631}, "nq5": {"L2_vs_matched": 0.00012920902459148155, "L2_vs_DOP853": 0.00012886650031562635, "avg_P_DAD": 0.9992340669835892, "min_P_DAD": 0.9987145513880453}}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/R/dt0.004/StudyF_EnergyBudget/nq4/studyF_nq4_csv/
+max |residual| : 0.0004943803638283763
+corr(loss_meas, loss_pred): 0.9999999429558799
+Study F done.
+Part R {"dt": 0.004, "steps": 250, "max_loss": 0.004408601898732933, "max_abs_remainder": 9.765504650230579e-06, "max_remainder_over_dt2": 0.6103440406394112, "order": null, "correlation": 0.9999999429558799}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/R/dt0.002/StudyF_EnergyBudget/nq4/studyF_nq4_csv/
+max |residual| : 0.00024802999779989857
+corr(loss_meas, loss_pred): 0.9999999854567944
+Study F done.
+Part R {"dt": 0.002, "steps": 500, "max_loss": 0.0022069735347908237, "max_abs_remainder": 2.441311705323173e-06, "max_remainder_over_dt2": 0.6103279263307932, "order": 2.0000380905497313, "correlation": 0.9999999854567944}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/R/dt0.001/StudyF_EnergyBudget/nq4/studyF_nq4_csv/
+max |residual| : 0.00012421614319175003
+corr(loss_meas, loss_pred): 0.9999999963218265
+Study F done.
+Part R {"dt": 0.001, "steps": 1000, "max_loss": 0.0011041270771438016, "max_abs_remainder": 6.102910342191403e-07, "max_remainder_over_dt2": 0.6102910342191403, "order": 2.0000872083234262, "correlation": 0.9999999963218265}
+[ExcelStore] openpyxl unavailable (ModuleNotFoundError("No module named 'openpyxl'")) -> wrote CSVs to RUN_DIR/results_appendix_rerun_20261214/R/dt0.0005/StudyF_EnergyBudget/nq4/studyF_nq4_csv/
+max |residual| : 6.215762664391403e-05
+corr(loss_meas, loss_pred): 0.9999999990746876
+Study F done.
+Part R {"dt": 0.0005, "steps": 2000, "max_loss": 0.000552219577683255, "max_abs_remainder": 1.5256617632262992e-07, "max_remainder_over_dt2": 0.6102647052905197, "order": 2.0000622415077483, "correlation": 0.9999999990746876}
+Wrote 5 validation tables to RUN_DIR/results_appendix_rerun_20261214/M
+largest relative difference: B_nq4_richardson_2 {'rerun': 7.780750927422877e-09, 'stored': 7.816931792125066e-09, 'rel_diff': 0.004628525061282799}
+done 1945.0 s {"calls": 8750, "compared": 8750, "max_abs_out_diff": 5.832300484617273e-10, "max_abs_p_diff": 1.8529622280993863e-13, "max_reset_residue": 0.0}

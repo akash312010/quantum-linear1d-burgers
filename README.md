@@ -1,73 +1,74 @@
-# Quantum 1D Linear Advection-Diffusion (Burgers) - Code & Results
+# Quantum simulation of variable-velocity transport: code, results and figures
 
-Code and results accompanying the manuscript by M. M. H. Akash, K. Shoele have already been submitted to the Journal.
+Code and results for the manuscript "Efficient Quantum Simulation of Variable-Velocity Transport with Continuous Source
+Injection" by M. M. H. Akash, T. Dev, N.-Q. Nguyen, Y. Chen, H. Wu, and K. Shoele.
+Version of 26 December 2026, for forced advection-diffusion in one and two dimensions.
 
-## Repository layout
+| Folder | Contents |
+|---|---|
+| `code/` | Python modules and run scripts, `slurm/` job files, `legacy/` the two June notebooks |
+| `results/` | raw output of every study (JSON, CSV, logs) |
+| `figures/` | one folder per figure: plotted numbers (`data/`), MATLAB script, final graphics (`out/`) |
+| `previous_version_Aug2026/` | the code and results published here in August 2026 (one dimension, earlier circuits), unchanged |
+| `MANIFEST.csv` | list of all files of the current version with size and sha256 |
 
-```
-source/
-    Quantum_Burgers_1D.ipynb          Main notebook: quantum algorithm implementation,
-                                       state preparation, DAD/Fourier time-stepping,
-                                       and Studies A-G driver cells.
-    execute_notebook_cells.py         Headless notebook-cell executor used by the
-                                       HPC batch jobs (run_all_studies_ag_hpc_v2.slurm).
-    pra_additional_validation.py      Study I: additional validation runs.
-    pra_theory_cost_analysis.py       Study H: theoretical circuit-cost scaling analysis.
-    build_paper_ready_results.py      Collates Studies A-I into the final paper-ready
-                                       export (tables/figures as used in the manuscript).
-    requirements_reproducibility.txt  Pinned package versions used to produce the
-                                       results in the paper.
+Evidence categories: **1** matrix calculation; **2** compiled Qiskit circuit with exact statevector simulation;
+**3** Qiskit Aer with a noise model. No quantum hardware was used.
 
-slurm/
-    run_all_studies_ag_hpc_v2.slurm       Runs Studies A-G (validation, convergence,
-                                           shots/noise, circuit cost, viscosity sweep,
-                                           energy budget, long-horizon).
-    run_fullsuite_h_hpc.slurm             Runs Study H (theory cost analysis).
-    run_additional_validation_hpc.slurm   Runs Study I (additional validation).
-    run_paper_ready_export_hpc.slurm      Collates A-G and H-I outputs into the final
-                                           paper-ready export.
+## Where each figure and table comes from
 
-    These scripts were run on the authors' institutional SLURM cluster and contain
-    placeholder paths (marked "EDIT ME" / wrapped in ${VAR:-default}) in place of the
-    original institution-specific paths. Set PYTHON_EXE and SCRATCH_ROOT (and, for
-    run_paper_ready_export_hpc.slurm, AG_JOB_ID) to match your own environment before
-    submitting, or simply run the underlying Python scripts directly (see below).
+| Paper | Figure folder | Results folder | Category |
+|---|---|---|---|
+| Fig. 1 | `Fig_circuit_step_1D` | circuit diagram | - |
+| Fig. 2 | `Fig_circuit_advection` | circuit diagram | - |
+| Fig. 3 | `Fig_circuit_2D` | circuit diagram | - |
+| Fig. 4, Tables I, II, VI | `Fig_1D_validation` | `11_1d_current_circuit` | 2 |
+| Fig. 5 | `Fig_1D_energy` | `11_1d_current_circuit` | 2 |
+| Fig. 6, Table IV | `Fig_1D_postselection` | `11_1d_current_circuit`, `14_long_run_classical` | 2; classical reference |
+| Fig. 7 | `Fig_2D_solution` | `13_solution_fields_2d` | 2 |
+| Fig. 8 | `Fig_2D_accuracy_energy` | `04_trajectories_2d` | 2 |
+| Fig. 9 | `Fig_2D_resolution` | `05_richardson_2d`, `06_vortex_accuracy` | 2 (b), 1 (a, c, d) |
+| Fig. 10, Table VIII | `Fig_sampling_noise` | `09_shot_sampling`, `10_noise_models` | 2, 3 |
+| Fig. 11, Table X | `Fig_cost_blocks` | `01_step_resources` | 2 |
+| Fig. 12, Table V | `Fig_resources` | `01_step_resources`, `02_velocity_independence`, `03_routing_heavy_hex`, `08_steps_vs_N` | 2, 1 (d) |
+| Fig. 13 | `Fig_A_validation_nq5` | `11_1d_current_circuit` | 2 |
+| Fig. 14 | `Fig_1D_longhorizon_supp` | `11_1d_current_circuit`, `14_long_run_classical` | 2; classical reference |
+| Table III | - | columns 3-5: `15_matrix_audit`; last two columns: `12_appendix_rerun/M` | 1 |
+| Table VII, App. A (four-harmonic source) | - | `12_appendix_rerun` | 2 |
+| Table IX | - | `12_appendix_rerun` | 2 |
 
-results/
-    Studies_A_G/    Per-study output folders (StudyA_Validation ... StudyG_LongHorizon):
-                     summary spreadsheets, CSVs, and figures for each study.
-    Studies_H_I/    StudyH_TheoryCost_fullsuite and StudyI_AdditionalValidation outputs.
-    paper_ready_export/  Final collated tables/figures as they appear in the manuscript.
+## How to run
 
-    Each study folder in results/ corresponds to the identically-named section of the
-    manuscript's Results and Appendix figures/tables (e.g. StudyC_ShotsNoise ->
-    finite-shot convergence figure, StudyD_CircuitCost -> circuit-resource audit table).
+    pip install -r requirements.txt
+    cd code
+    python trotter_steps_vs_N.py 1d                    # matrix study
+    python caseA_qtraj_2d.py --help                    # 2D circuit trajectories (long; use the job files in slurm/)
+    python make_figure_data.py                         # rebuilds the plotted numbers from results/ and compares them
+    python long_run_classical.py                       # steady state and classical field of the long 1D run
+    python theory_cost_analysis.py --max-nq 8 --outdir OUT    # matrix audit of Table III (a few minutes)
+    python ../figures/00_results/results_numbers.py    # recomputes the numbers quoted in the Results section
 
-## Reproducing the results
+In the job files, replace `YOUR_QUEUE` and `/path/to/code` with your own values. Figures: in MATLAB, run
+`figures/00_results/run_all.m`, or `make_figure.m` in one folder; then `python figures/00_results/make_previews.py` adds the
+labels with LaTeX. The order is: study script -> `results/` -> `make_figure_data.py` -> `make_figure.m` -> `make_previews.py`.
+The circuit figures 1-3 are drawings, not computed plots.
 
-1. Create an environment with the pinned versions in
-   source/requirements_reproducibility.txt:
+Windows: clone or unzip into a folder with a short path (for example `C:/QLT`), because some file paths are long.
 
-   pip install -r source/requirements_reproducibility.txt
+## Names used in the code
+- `caseA` / "Case A" is the method of the paper: centered finite-difference advection. `A_mux` is the multiplexed circuit
+  of the paper. `A_orig`, "original" and "legacy" mean the earlier one-rotation-per-pair circuit. It has the same split
+  map, it is kept only as an independent check, and it is not shown in the paper.
+- `model_1d`, `split_map_1d`, `model_2d`: parameters and matrix form. `circuit_tools_2d`: shared circuit functions.
+  `caseA_mux_2d`, `caseA_step_2d`, `caseA_1d_story`, `caseA_newstep_resources`: circuits of the paper.
 
-2. Either run source/Quantum_Burgers_1D.ipynb directly (e.g. via Jupyter or
-   `jupyter nbconvert --execute`), or adapt the slurm/*.slurm scripts to your own
-   HPC/SLURM environment (edit the placeholder paths noted above) and submit with
-   sbatch.
-
-3. source/build_paper_ready_results.py collates the individual study outputs
-   (results/Studies_A_G, results/Studies_H_I) into the final paper-ready tables
-   and figures (results/paper_ready_export).
-
-## Notes
-
-- results/ is provided as-generated so the manuscript's figures and tables can be
-  checked against the raw output without re-running anything.
-- Institution-specific filesystem paths and usernames from the original HPC runs have
-  been replaced with generic placeholders throughout slurm/ and in captured notebook
-  output; no functional code was changed.
+## Notes on this version
+- Shared modules were renamed, and private folder and computer names were replaced (`RUN_DIR`, `local`, `cluster-node`).
+  No result value was changed. Some long result file and folder names were shortened; the logs show the original names.
+- The sha256 values stored inside the result files identify the scripts at the time of each run, before the renaming.
+  They therefore differ from the files in `code/`.
+- `results/11_1d_current_circuit/legacy/` is the earlier circuit run on the same studies, for comparison.
 
 ## Citation
 
-If you use this code or data, please cite the accompanying paper (see manuscript for
-full citation once published) and, if applicable, this archive's DOI.
+If you use this code or data, please cite the accompanying paper.

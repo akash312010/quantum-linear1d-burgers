@@ -1,0 +1,61 @@
+% qfig.sty -- text layer for no-text MATLAB figures, built on an overpic template.
+% 9 Dec 2026.
+%
+% MATLAB draws only graphics (axes, tick marks, lines, markers, legend keys). Every piece of text is
+% placed here with overpic \put, so the figure text is typeset by LaTeX in one font and one size.
+%
+% Coordinates: overpic "percent" = 1% of the LONGER side of the PDF. For a landscape figure
+% x runs 0..100 and y runs 0..100*H/W. The MATLAB kit (fk_export.m) writes these numbers for you.
+%
+% Include the PDF at its true width (the MATLAB canvas width) so the font size is the printed size:
+%   single column  W = 8.6 cm  -> width=\columnwidth  (REVTeX two-column: 3.375 in)
+%   double column  W = 17.8 cm -> width=\textwidth    (REVTeX two-column: 7.0 in)
+%
+% Usage
+%   \usepackage{qfig}
+%   \qfigsizes{9}{10}          % tick-number size, label size in pt (default 9/10; e.g. \qfigsizes{12}{12})
+%   \qfiggrid                  % optional: show overpic's placement grid while adjusting; remove when done
+%   \begin{qfigure}[width=\textwidth]{Fig_x.pdf}
+%     \qxt{20.1}{3.2}{0.01}     % x tick number   (anchored at its top centre)
+%     \qyt{6.0}{30.0}{\qsci{10}{-3}}  % y tick number (anchored at its right end)
+%     \qxl{30}{0.5}{$\Delta t$} % x-axis label    (anchored at its top centre)
+%     \qyl{1.2}{35}{Error}      % y-axis label    (rotated, centred)
+%     \qleg{15}{60}{$16^2$}     % legend text     (anchored at its left end, vertically centred)
+%     \qpanel{9}{66}{a}         % panel letter -> (a), anchored at its top-left
+%     \qtxt[c]{50}{40}{any text}% free text, anchor l, r, t, b, c or combinations (lt, rb, ...)
+%   \end{qfigure}
+%
+% Font: Helvetica (phv, same letter widths as Arial) for text; sansmath for math inside labels.
+% Nothing here changes the document's own fonts: the switch is local to each label.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{qfig}[2026/12/09 overpic text layer for MATLAB figures]
+\RequirePackage[percent]{overpic}
+\RequirePackage{graphicx}
+\RequirePackage{xcolor}
+\RequirePackage{sansmath}
+% Helvetica (phv) is selected locally with \fontfamily{phv}; loading helvet is not needed, so the
+% document's own serif and sans fonts are untouched.
+
+\newcommand{\qf@tick}{9}
+\newcommand{\qf@lab}{10}
+\newcommand{\qfigsizes}[2]{\renewcommand{\qf@tick}{#1}\renewcommand{\qf@lab}{#2}}
+\newcommand{\qfigtickfont}{\fontfamily{phv}\fontsize{\qf@tick}{\qf@tick}\selectfont\sansmath}
+\newcommand{\qfiglabfont}{\fontfamily{phv}\fontsize{\qf@lab}{\qf@lab}\selectfont\sansmath}
+
+\newif\ifqf@grid \qf@gridfalse
+\newcommand{\qfiggrid}{\qf@gridtrue}
+\newenvironment{qfigure}[2][width=\linewidth]
+  {\ifqf@grid\begin{overpic}[#1,grid,tics=5]{#2}\else\begin{overpic}[#1]{#2}\fi}
+  {\end{overpic}}
+
+% numbers such as 10^{-3} in the tick font (sans minus sign)
+\newcommand{\qsci}[2]{#1\textsuperscript{\ensuremath{#2}}}
+
+\newcommand{\qxt}[3]{\put(#1,#2){\makebox(0,0)[t]{\qfigtickfont #3}}}
+\newcommand{\qyt}[3]{\put(#1,#2){\makebox(0,0)[r]{\qfigtickfont #3}}}
+\newcommand{\qxl}[3]{\put(#1,#2){\makebox(0,0)[t]{\qfiglabfont #3}}}
+\newcommand{\qyl}[3]{\put(#1,#2){\makebox(0,0){\rotatebox{90}{\qfiglabfont #3}}}}
+\newcommand{\qleg}[3]{\put(#1,#2){\makebox(0,0)[l]{\qfigtickfont #3}}}
+\newcommand{\qpanel}[3]{\put(#1,#2){\makebox(0,0)[lt]{\qfiglabfont (#3)}}}
+\newcommand{\qtxt}[4][c]{\put(#2,#3){\makebox(0,0)[#1]{\qfigtickfont #4}}}
+\endinput

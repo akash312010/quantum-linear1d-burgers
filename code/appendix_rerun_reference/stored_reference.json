@@ -1,0 +1,86 @@
+{
+ "note": "stored June 2026 values: studies A and B with the four-harmonic source (previous circuit); remainder table (matrix code)",
+ "sources": {
+  "A_nq4": [
+   "08_Figures_and_Results/Final Results/StudyA_Validation/nq4/multi_sine4/studyA_multi_sine4_nq4.xlsx",
+   "4c0f299a8ce705319f10868c8dd98f4e55baa48a352338e92ec6429e4022b7bb"
+  ],
+  "B_nq4": [
+   "08_Figures_and_Results/Final Results/StudyB_Convergence/nq4/multi_sine4/studyB_multi_sine4_nq4.xlsx",
+   "615ec2d1b03c44b4ee0c1b464c0c1c2e1819d6d10784a6dd2eb164e412246332"
+  ],
+  "A_nq5": [
+   "08_Figures_and_Results/Final Results/StudyA_Validation/nq5/multi_sine4/studyA_multi_sine4_nq5.xlsx",
+   "323667823832f214229c785cf87eccbe350ad606bdedf9bcb7433c814a2101c1"
+  ],
+  "B_nq5": [
+   "08_Figures_and_Results/Final Results/StudyB_Convergence/nq5/multi_sine4/studyB_multi_sine4_nq5.xlsx",
+   "49cf54f76c9940b5ef715f47765ddcec6cf3fcedd43c1311907455f6e9aa0dac"
+  ],
+  "matrix_tables": "see stored_sources_sha256.txt"
+ },
+ "A_nq4": {
+  "L2_vs_matched": 2.564127781563998e-05,
+  "L2_vs_DOP853": 2.573680569999326e-05,
+  "avg_P_DAD": 0.9992466317484193,
+  "min_P_DAD": 0.9987755106781597
+ },
+ "B_nq4": {
+  "dt": [
+   0.01,
+   0.005,
+   0.0025,
+   0.00125
+  ],
+  "L2_err": [
+   0.002574940338823846,
+   0.0006434969784185516,
+   0.0001608592609211223,
+   4.021388168388001e-05
+  ],
+  "richardson": [
+   1.98758530757022e-06,
+   1.241100705684538e-07,
+   7.816931792125066e-09
+  ]
+ },
+ "A_nq5": {
+  "L2_vs_matched": 0.0001292090115709899,
+  "L2_vs_DOP853": 0.0001288664873046778,
+  "avg_P_DAD": 0.9992340669834057,
+  "min_P_DAD": 0.9987145513878621
+ },
+ "B_nq5": {
+  "dt": [
+   0.01,
+   0.005,
+   0.0025,
+   0.00125
+  ],
+  "L2_err": [
+   0.01288915413095543,
+   0.003221850541284006,
+   0.0008054264728088323,
+   0.0002013542029577839
+  ],
+  "richardson": [
+   5.155180142955223e-05,
+   3.211055702061304e-06,
+   2.004467671240581e-07
+  ]
+ },
+ "remainder_matrix": {
+  "dt": [
+   0.004,
+   0.002,
+   0.001,
+   0.0005
+  ],
+  "max_abs_remainder": [
+   9.765504720203252e-06,
+   2.4413117429987648e-06,
+   6.102910800563893e-07,
+   1.5256621463237158e-07
+  ]
+ }
+}

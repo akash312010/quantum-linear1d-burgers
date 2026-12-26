@@ -1,0 +1,24 @@
+[
+ {
+  "file": "H_energy_T50.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/check_new.json"
+  ],
+  "note": "current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2; studyG.energy_t"
+ },
+ {
+  "file": "H_field_T50.csv",
+  "source": [
+   "results/11_1d_current_circuit/new/check_new.json",
+   "results/14_long_run_classical"
+  ],
+  "note": "u_quantum: current circuit, 1D rerun (RCC 13463732, 6 Dec 2026), evidence category 2; u_dop853 and u_steady: classical (no circuit), stored Study G; relative L2(u_quantum - u_dop853) = 1.7606e-05, equal to the rerun value"
+ },
+ {
+  "file": "(text)",
+  "source": [
+   "results/14_long_run_classical"
+  ],
+  "note": "classical: cond(A) = 5196.9"
+ }
+]

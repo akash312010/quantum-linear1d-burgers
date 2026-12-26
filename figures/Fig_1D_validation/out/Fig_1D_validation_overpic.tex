@@ -1,0 +1,54 @@
+% Fig_1D_validation_overpic.tex -- written by fk_export.m on 2026-12-16 00:53
+% Canvas 8.6 x 9.1 cm; overpic unit = 1% of 9.1 cm. Text sizes: \qfigsizes{9}{9}.
+% Positions are computed from the MATLAB axes; adjust by eye with \qfiggrid if needed.
+\begin{qfigure}[width=\columnwidth]{Fig_1D_validation.pdf}
+  % ---- panel a ----
+  \qxt{18.13}{59.07}{0}
+  \qxt{32.14}{59.07}{0.5}
+  \qxt{46.15}{59.07}{1}
+  \qyt{17.03}{67.38}{0}
+  \qyt{17.03}{73.39}{0.1}
+  \qyt{17.03}{79.40}{0.2}
+  \qyt{17.03}{85.41}{0.3}
+  \qxl{32.14}{54.04}{$x$}
+  \qyl{6.79}{74.59}{$u(x,T)$}
+  \qpanel{5.04}{93.82}{a}
+  \qleg{12.64}{97.80}{Quantum}
+  \qleg{36.26}{97.80}{DOP853}
+  \qleg{62.09}{97.80}{Classical (Strang)}
+  % ---- panel b ----
+  \qxt{65.38}{59.07}{0}
+  \qxt{79.40}{59.07}{0.5}
+  \qxt{93.41}{59.07}{1}
+  \qyt{64.29}{64.29}{\qsci{10}{-8}}
+  \qyt{64.29}{76.65}{\qsci{10}{-5}}
+  \qyt{64.29}{89.01}{\qsci{10}{-2}}
+  \qxl{79.40}{54.04}{$x$}
+  \qyl{49.85}{74.59}{$|u_q-u_{\rm ref}|$}
+  \qpanel{48.11}{93.82}{b}
+  \qleg{73.96}{86.37}{vs DOP853}
+  \qleg{73.96}{81.66}{vs Strang}
+  % ---- panel c ----
+  \qxt{20.27}{9.34}{\qsci{10}{-3}}
+  \qxt{42.28}{9.34}{\qsci{10}{-2}}
+  \qyt{17.03}{10.44}{\qsci{10}{-10}}
+  \qyt{17.03}{20.05}{\qsci{10}{-7}}
+  \qyt{17.03}{29.67}{\qsci{10}{-4}}
+  \qyt{17.03}{39.29}{\qsci{10}{-1}}
+  \qxl{32.14}{4.31}{$\Delta t$}
+  \qyl{2.00}{24.86}{$L_2$ error}
+  \qpanel{0.16}{44.09}{c}
+  \qleg{12.64}{48.08}{base scheme}
+  \qleg{44.51}{48.08}{Richardson}
+  \qleg{73.08}{48.08}{slopes 2, 4}
+  % ---- panel d ----
+  \qxt{67.52}{9.34}{\qsci{10}{-3}}
+  \qxt{89.53}{9.34}{\qsci{10}{-2}}
+  \qyt{64.29}{10.44}{\qsci{10}{-10}}
+  \qyt{64.29}{20.05}{\qsci{10}{-7}}
+  \qyt{64.29}{29.67}{\qsci{10}{-4}}
+  \qyt{64.29}{39.29}{\qsci{10}{-1}}
+  \qxl{79.40}{4.31}{$\Delta t$}
+  \qyl{49.25}{24.86}{$L_2$ error}
+  \qpanel{47.41}{44.09}{d}
+\end{qfigure}

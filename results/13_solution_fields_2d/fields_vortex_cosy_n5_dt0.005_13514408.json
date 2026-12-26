@@ -1,0 +1,65 @@
+{
+ "meta": {
+  "python": "3.9.25",
+  "numpy": "2.0.2",
+  "host": "cluster-node",
+  "time": "2026-12-15 23:46:36",
+  "sha256": "669910ed37a531dec369e07094e4de0543d6507fd3772548ec770a07f123a207",
+  "sha256_model_2d": "083f4d948d02ece268f2d33145134f2a3f383e0e640648ec08f37c4227f9cdc8",
+  "qiskit": "2.2.3",
+  "qiskit_aer": "0.17.2",
+  "slurm_job_id": "13514408",
+  "standalone_kernel_qubits_initially_zero": false,
+  "sha256_caseA_qtraj_2d_fields.py": "c10803cb6d8fd93a62c45d331fab5b2478689d5c518eb214f04b87f971c84364",
+  "sha256_caseA_step_2d.py": "e5040fd559a611459e5f310e9346f6f6710b40fc997ab1973d9aeb379edfeb72",
+  "sha256_caseA_mux_2d.py": "a2b18762f478dbbd425abd5a8ccac88ba5eefe6beb7756397e6a35a490950ca8",
+  "sha256_caseA_2d_qiskit.py": "8b508a5c2263a817d95603fc41db7662af0dad4455da06db479bed8048c179e4",
+  "sha256_model_2d.py": "083f4d948d02ece268f2d33145134f2a3f383e0e640648ec08f37c4227f9cdc8"
+ },
+ "args": {
+  "n": 5,
+  "dt": 0.005,
+  "times": [
+   1.0,
+   5.0
+  ],
+  "velocity": "vortex",
+  "forcing": "cosy",
+  "stored": "results_qtraj32_20261206/caseA_qtraj_qiskit_A_mux_vortex_cosy_n5_dt0.02-0.01-0.005-0.0025_n5_vortex_cosy_13464572.json",
+  "out": "results_fields_2d_20261215"
+ },
+ "nu": 0.008,
+ "steps": 1000,
+ "cx_per_step": 4356,
+ "log_total_P": -3.141377766882274,
+ "max_step_diff_vs_matrix": 2.9423259969289155e-10,
+ "max_ancilla_residue": 0.0,
+ "rows": [
+  {
+   "t": 1.0,
+   "split_error": 0.005198310180556591,
+   "max_abs_error": 0.00887101051994943,
+   "max_imag": 2.2954078229269046e-10,
+   "energy": 0.12937733056882833,
+   "u_min": -0.4085082788825919,
+   "u_max": 1.6383370907691428
+  },
+  {
+   "t": 5.0,
+   "split_error": 0.002634474705861433,
+   "max_abs_error": 0.00407376668196624,
+   "max_imag": 4.6225309869870266e-10,
+   "energy": 0.3813616315235474,
+   "u_min": -0.9397449406625129,
+   "u_max": 1.5361222503950103
+  }
+ ],
+ "diff_vs_stored": {
+  "split_error": 0.0,
+  "energy": 1.1102230246251565e-16,
+  "logP": 0.0,
+  "cx": 0
+ },
+ "status": "PASS",
+ "seconds": 602.0
+}

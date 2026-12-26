@@ -1,0 +1,10 @@
+2 4 step new/modewise 46 36 diff 26 8 depth 164 109 err 4.5e-15 1.2e-15 0.1 s
+3 8 step new/modewise 110 76 diff 64 16 depth 373 219 err 7.5e-15 9.1e-15 0.1 s
+4 16 step new/modewise 224 168 diff 118 32 depth 692 414 err 2.9e-15 4.6e-15 0.2 s
+5 32 step new/modewise 396 308 diff 188 64 depth 1201 798 err 1.8e-14 2.3e-15 0.3 s
+6 64 step new/modewise 634 556 diff 274 128 depth 1893 1482 err 1.4e-14 7.4e-15 0.6 s
+7 128 step new/modewise 966 920 diff 376 256 depth 2856 2663 err 1.6e-14 5.9e-15 1.4 s
+8 256 step new/modewise 1428 1568 diff 494 512 depth 4211 4791 err 9.4e-15 4.4e-15 1.4 s
+9 512 step new/modewise 2136 2660 diff 628 1024 depth 6213 8715 err 1.9e-14 1.7e-12 3.3 s
+10 1024 step new/modewise 3254 4716 diff 778 2048 depth 9339 16283 err 1.2e-14 3.9e-12 15.8 s
+done 23.9

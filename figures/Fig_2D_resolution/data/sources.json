@@ -1,0 +1,30 @@
+[
+ {
+  "file": "fig4_vortex_field64.csv",
+  "source": [
+   "results/06_vortex_accuracy"
+  ],
+  "note": ""
+ },
+ {
+  "file": "fig4_space_error.csv",
+  "source": [
+   "results/06_vortex_accuracy"
+  ],
+  "note": ""
+ },
+ {
+  "file": "fig4_split_total.csv",
+  "source": [
+   "results/06_vortex_accuracy"
+  ],
+  "note": ""
+ },
+ {
+  "file": "fig8_richardson.csv",
+  "source": [
+   "results/05_richardson_2d"
+  ],
+  "note": ""
+ }
+]

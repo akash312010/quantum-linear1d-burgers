@@ -1,0 +1,7 @@
+# Label positions adjusted by hand after export (14 Dec 2026): legend rows aligned with their symbols,
+# panel letters and y-labels kept inside the canvas. make_previews.py applies each line (old<TAB>new)
+# to out/<name>_overpic.tex after every MATLAB export.
+\qyl{0.09}{24.86}{$L_2$ error}	\qyl{2.00}{24.86}{$L_2$ error}
+\qpanel{-1.65}{44.09}{c}	\qpanel{0.16}{44.09}{c}
+\qyl{47.34}{24.86}{$L_2$ error}	\qyl{49.25}{24.86}{$L_2$ error}
+\qpanel{45.60}{44.09}{d}	\qpanel{47.41}{44.09}{d}

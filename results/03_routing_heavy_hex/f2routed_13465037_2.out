@@ -1,0 +1,6 @@
+{"dim": 2, "n": 2, "vel": "vortex", "all_to_all": 138, "depth": 432, "heavyhex": [256, 193, 193], "heavyhex_depth": 521, "native": 270, "active": 5, "err": 1.0824105129980738e-14, "s": 0.3}
+{"dim": 2, "n": 3, "vel": "vortex", "all_to_all": 432, "depth": 1540, "heavyhex": [836, 877, 836], "heavyhex_depth": 1736, "native": 876, "active": 7, "err": 6.452693797685659e-15, "s": 1.0}
+{"dim": 2, "n": 4, "vel": "vortex", "all_to_all": 1336, "depth": 5255, "heavyhex": [2901, 2913, 3207], "heavyhex_depth": 6011, "native": 2965, "active": 9, "err": 1.9234874546447742e-14, "s": 3.2}
+{"dim": 2, "n": 5, "vel": "vortex", "all_to_all": 4356, "depth": 19153, "heavyhex": [10141, 11204, 10141], "heavyhex_depth": 21247, "native": 10179, "active": 15, "err": 4.096418054386907e-14, "s": 40.2}
+{"dim": 2, "n": 6, "vel": "vortex", "all_to_all": 15540, "depth": 69710, "heavyhex": [41712, 40705, 36964], "heavyhex_depth": 75218, "native": 41964, "active": 14, "err": 8.655114888208357e-14, "s": 72.5}
+done 121.8 s

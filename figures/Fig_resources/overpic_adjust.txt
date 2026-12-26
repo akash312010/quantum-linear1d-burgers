@@ -1,0 +1,10 @@
+# Label positions adjusted by hand after export (14 Dec 2026): legend rows aligned with their symbols,
+# panel letters and y-labels kept inside the canvas. make_previews.py applies each line (old<TAB>new)
+# to out/<name>_overpic.tex after every MATLAB export.
+\qleg{15.45}{66.01}{CX, all velocities}	\qleg{15.45}{65.61}{CX, all velocities}
+\qleg{65.45}{66.01}{CX, all velocities}	\qleg{65.45}{65.61}{CX, all velocities}
+\qleg{25.00}{9.67}{1D, bump}	\qleg{25.00}{9.95}{1D, bump}
+\qleg{25.00}{7.26}{1D, random}	\qleg{25.00}{7.85}{1D, random}
+\qleg{38.48}{9.67}{2D, vortex}	\qleg{38.48}{9.95}{2D, vortex}
+\qleg{38.48}{7.26}{2D, random}	\qleg{38.48}{7.85}{2D, random}
+\qyl{53.18}{19.31}{steps $K$}	\qyl{53.18}{19.31}{steps $M$}

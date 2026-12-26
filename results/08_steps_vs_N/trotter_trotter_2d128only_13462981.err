@@ -1,0 +1,6 @@
+RUN_DIR/trotter_steps_vs_N.py:47: RankWarning: Polyfit may be poorly conditioned
+  fits[str(eps)] = float(np.polyfit(x, y, 1)[0])
+RUN_DIR/trotter_steps_vs_N.py:47: RankWarning: Polyfit may be poorly conditioned
+  fits[str(eps)] = float(np.polyfit(x, y, 1)[0])
+RUN_DIR/trotter_steps_vs_N.py:47: RankWarning: Polyfit may be poorly conditioned
+  fits[str(eps)] = float(np.polyfit(x, y, 1)[0])

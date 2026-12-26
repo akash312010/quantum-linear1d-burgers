@@ -1,0 +1,16 @@
+[
+ {
+  "file": "fields_tg.csv",
+  "source": [
+   "results/13_solution_fields_2d/fields_tg_cosy_n5_dt0.005_13514409.npz"
+  ],
+  "note": "category 2, 32x32, dt 0.005, cos 2 pi y source"
+ },
+ {
+  "file": "fields_vortex.csv",
+  "source": [
+   "results/13_solution_fields_2d/fields_vortex_cosy_n5_dt0.005_13514408.npz"
+  ],
+  "note": "category 2, 32x32, dt 0.005, cos 2 pi y source"
+ }
+]

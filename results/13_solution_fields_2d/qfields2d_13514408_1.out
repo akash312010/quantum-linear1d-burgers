@@ -1,0 +1,6 @@
+saved t = 1.0
+saved t = 5.0
+{'t': 1.0, 'split_error': 0.005198310180556591, 'max_abs_error': 0.00887101051994943, 'max_imag': 2.2954078229269046e-10, 'energy': 0.12937733056882833, 'u_min': -0.4085082788825919, 'u_max': 1.6383370907691428}
+{'t': 5.0, 'split_error': 0.002634474705861433, 'max_abs_error': 0.00407376668196624, 'max_imag': 4.6225309869870266e-10, 'energy': 0.3813616315235474, 'u_min': -0.9397449406625129, 'u_max': 1.5361222503950103}
+difference from the stored run: {'split_error': 0.0, 'energy': 1.1102230246251565e-16, 'logP': 0.0, 'cx': 0}
+PASS -> results_fields_2d_20261215/fields_vortex_cosy_n5_dt0.005_13514408 602.0 s
